@@ -1,17 +1,21 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **161 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **5 new** in the last 48h · **506 companies polled** · updated Dec 01, 2026 at 02:13 UTC.
+A self-updating engine that tracks **165 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **11 new** in the last 48h · **506 companies polled** · updated Dec 01, 2026 at 19:24 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
 > Legend: **✓** = employer has an H-1B track record in USCIS data · **🆕** = seen in the last 48h · dates marked **~** are estimated from when the engine first saw the role (the source didn't publish one). Sponsorship signals are detected from posting text and USCIS history — strong hints, not guarantees. Always confirm on the source posting.
 
 
-## Cybersecurity (21 open)
+## Cybersecurity (25 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
 | Snorkel AI ✓ | Research Internship — Open Benchmarks Red Team 🆕 | Internship | San Francisco, CA (Hybrid) | 2026-12-01 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004) |
+| Robinhood ✓ | Corporate Systems Intern (Summer 2027) 🆕 | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-01 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
+| Robinhood ✓ | Crypto Compliance Intern (Summer 2027) 🆕 | Internship | New York, NY · $24.65 - $29 per hour | 2026-12-01 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
+| Robinhood ✓ | Enterprise Risk Management Intern (Summer 2027) 🆕 | Internship | Washington, DC · $24.65 - $29 per hour | 2026-12-01 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
+| Robinhood ✓ | Enterprise Security Intern (Summer 2027) 🆕 | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-01 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | Coinbase ✓ | Security Engineer Intern | Internship | Hybrid - New York, NY | 2026-11-25 ~ | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
 | Lucid Motors ✓ | Product Security Engineering Intern, Summer 2027 | Internship | Newark, CA · $53 to $72 | 2026-11-20 ~ | [Apply](https://lucidmotors.com/careers/search/5290941007?gh_jid=5290941007) |
 | Lightmatter ✓ | IT and Security Intern – Summer 2027 | Internship | Boston, MA | 2026-11-19 ~ | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008) |
@@ -39,6 +43,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 |---|---|---|---|---|---|
 | Waymo ✓ | 2027 Summer Intern, PhD, Generative Sensor Simulation 🆕 | Internship | Mountain View, California, United States | 2026-12-01 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, Multimodal LLM 🆕 | Internship | Mountain View, CA, USA | 2026-12-01 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) |
+| Snorkel AI ✓ | Research Internship —  Frontier Benchmarks & Environments 🆕 | Internship | San Francisco, CA (Hybrid) | 2026-12-01 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004) |
 | Snorkel AI ✓ | Research Internship — Human AI Systems 🆕 | Internship | San Francisco, CA (Hybrid) | 2026-12-01 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation | Internship | Mountain View, California, USA | 2026-11-25 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8415223) |
 | SambaNova Systems ✓ | AI Performance Engineer Intern | Internship | Austin, Texas, United States; San Jose, California, United States | 2026-11-25 ~ | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |
@@ -119,10 +124,9 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Scale AI ✓ | Software Engineering Intern (Summer 2027) | Internship | San Francisco, CA | 2026-09-04 ~ | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) |
 | Scale AI ✓ | Software Engineer - New Grad | New Grad | San Francisco, CA | 2026-09-04 ~ | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) |
 | SingleStore ✓ | Engineering Talent Community | New Grad | United States & EMEA | 2026-08-11 ~ | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/7839324) |
-| Nuro ✓ | Software Engineer, AI Platform - Intern | Internship | Mountain View, California (HQ) | 2026-08-11 ~ | [Apply](https://nuro.ai/careersitem?gh_jid=7351061) |
-| Nuro ✓ | Software Engineer, AI Platform - New Grad | New Grad | Mountain View, California (HQ) · $153,000 to $176,000 | 2026-08-11 ~ | [Apply](https://nuro.ai/careersitem?gh_jid=7351066) |
 | Ginkgo Bioworks ✓ | Software Graduate Intern, Autonomous Lab | Internship | Emeryville, California · $45,100-$63,600 | 2026-08-11 ~ | [Apply](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033171007) |
 | Ginkgo Bioworks ✓ | Software Intern, Autonomous Lab | Internship | Emeryville, California · $37,700-$53,500 | 2026-08-11 ~ | [Apply](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007) |
+| Skydio ✓ | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) 🆕 | Internship | San Mateo, California, United States · $47/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb/application) |
 | Zoox ✓ | PhD Data Scientist Intern [Summer 2027] 🆕 | Internship | Foster City, CA | 2026-11-30 | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | Snowflake ✓ | Product Management Intern (Summer 2027) | Internship | US-CA-Menlo Park · $60 – $70 per hour | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application) |
 | Zoox ✓ | Supply Chain AI Intern [Summer 2027] | Internship | Foster City, CA | 2026-11-20 | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
@@ -178,7 +182,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 | Applied Intuition ✓ | Research Intern - Reinforcement Learning, Self-Driving | Internship | Sunnyvale · $65 per hour | 2024-09-21 | [Apply](https://jobs.ashbyhq.com/applied/ce58d9fd-f22b-4336-80b5-ba1e8d764526/application) |
 
-## Recently closed — 26 in the last 14 days
+## Recently closed — 28 in the last 14 days
 
 - Amazon.com Services LLC — Software Development Engineer (Database) Early Career- 2027 (US)
 - ServiceNow — Security Engineering & Automation Intern
@@ -206,12 +210,14 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Pinterest — Master's University Grad Machine Learning Engineer 2027 (USA)
 - Sezzle — A.I. Engineering Intern
 - Pinterest — PhD University Grad Machine Learning Engineer (USA)
+- Nuro — Software Engineer, AI Platform - New Grad
+- Nuro — Software Engineer, AI Platform - Intern
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 435 feeds fetched · 161 open roles · 110.1s.
+Engine (last run): 506 companies · 435 feeds fetched · 165 open roles · 110.5s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
