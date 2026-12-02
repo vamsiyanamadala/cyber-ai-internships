@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **165 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **11 new** in the last 48h · **506 companies polled** · updated Dec 01, 2026 at 19:24 UTC.
+A self-updating engine that tracks **166 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **12 new** in the last 48h · **506 companies polled** · updated Dec 02, 2026 at 16:12 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -37,10 +37,11 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Prophet Security ✓ | Software Engineer, Backend Intern | Internship | Palo Alto (In office) | 2026-08-25 | [Apply](https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612/application) |
 | Palantir ✓ | Information Security Engineer, Internship | Internship | New York, NY | 2022-08-03 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
 
-## AI/ML (140 open)
+## AI/ML (141 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
+| Snorkel AI ✓ | Research Internship — RL 🆕 | Internship | San Francisco, CA (Hybrid) | 2026-12-02 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Generative Sensor Simulation 🆕 | Internship | Mountain View, California, United States | 2026-12-01 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, Multimodal LLM 🆕 | Internship | Mountain View, CA, USA | 2026-12-01 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) |
 | Snorkel AI ✓ | Research Internship —  Frontier Benchmarks & Environments 🆕 | Internship | San Francisco, CA (Hybrid) | 2026-12-01 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004) |
@@ -182,12 +183,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 | Applied Intuition ✓ | Research Intern - Reinforcement Learning, Self-Driving | Internship | Sunnyvale · $65 per hour | 2024-09-21 | [Apply](https://jobs.ashbyhq.com/applied/ce58d9fd-f22b-4336-80b5-ba1e8d764526/application) |
 
-## Recently closed — 28 in the last 14 days
+## Recently closed — 24 in the last 14 days
 
-- Amazon.com Services LLC — Software Development Engineer (Database) Early Career- 2027 (US)
-- ServiceNow — Security Engineering & Automation Intern
-- Amazon.com Services LLC — 2026 Applied Science Internship - United States, PhD Student Science Recruiting, Frontier AI & Robotics
-- Waymo — 2027 Summer Intern, MS/PhD, Product Data Science
 - Databricks — Software Engineer - New Grad, Distributed Data Systems (2027 Start)
 - Waymo — 2027 Summer Intern, MS/PhD, Perception, Model Lifecycle
 - Kodiak Robotics — Winter 2027 Intern, Security
@@ -217,7 +214,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 435 feeds fetched · 165 open roles · 110.5s.
+Engine (last run): 506 companies · 435 feeds fetched · 166 open roles · 117.1s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
