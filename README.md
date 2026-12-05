@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **156 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **4 new** in the last 48h · **506 companies polled** · updated Dec 05, 2026 at 10:47 UTC.
+A self-updating engine that tracks **156 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **2 new** in the last 48h · **506 companies polled** · updated Dec 05, 2026 at 19:18 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -11,7 +11,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
-| Labelbox ✓ | Cyber Security Intern (contract) 🆕 | Internship | Remote, United States | 2026-12-03 ~ | [Apply](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) |
+| Labelbox ✓ | Cyber Security Intern (contract) | Internship | Remote, United States | 2026-12-03 ~ | [Apply](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) |
 | Snorkel AI ✓ | Research Internship — Open Benchmarks Red Team | Internship | San Francisco, CA (Hybrid) | 2026-12-01 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004) |
 | Robinhood ✓ | Corporate Systems Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-01 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
 | Robinhood ✓ | Crypto Compliance Intern (Summer 2027) | Internship | New York, NY · $24.65 - $29 per hour | 2026-12-01 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
@@ -33,7 +33,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
-| Affirm ✓ | Software Engineer Intern - Machine Learning (Summer 2027), Early Career 🆕 | Internship | San Francisco, California, United States | 2026-12-03 ~ | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008645003) |
+| Affirm ✓ | Software Engineer Intern - Machine Learning (Summer 2027), Early Career | Internship | San Francisco, California, United States | 2026-12-03 ~ | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008645003) |
 | Snorkel AI ✓ | Research Internship — RL | Internship | San Francisco, CA (Hybrid) | 2026-12-02 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Generative Sensor Simulation | Internship | Mountain View, California, United States | 2026-12-01 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, Multimodal LLM | Internship | Mountain View, CA, USA | 2026-12-01 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) |
@@ -205,7 +205,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 431 feeds fetched · 156 open roles · 107.6s.
+Engine (last run): 506 companies · 431 feeds fetched · 156 open roles · 104.8s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
