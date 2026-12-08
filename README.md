@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **150 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **3 new** in the last 48h · **506 companies polled** · updated Dec 08, 2026 at 08:16 UTC.
+A self-updating engine that tracks **153 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **7 new** in the last 48h · **506 companies polled** · updated Dec 08, 2026 at 20:35 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -29,10 +29,14 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Prophet Security ✓ | Software Engineer, Backend Intern | Internship | Palo Alto (In office) | 2026-08-25 | [Apply](https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612/application) |
 | Palantir ✓ | Information Security Engineer, Internship | Internship | New York, NY | 2022-08-03 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
 
-## AI/ML (133 open)
+## AI/ML (136 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
+| Waymo ✓ | 2027 Summer Intern, BS/MS, Machine Learning Engineer 🆕 | Internship | Mountain View, California | 2026-12-08 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
+| Lucid Motors ✓ | Intern, AI Strategy and Governance, Summer 2027 🆕 | Internship | Newark, CA | 2026-12-08 ~ | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
+| Lucid Motors ✓ | Intern, AI Strategy and Value Realization, Summer 2027 🆕 | Internship | Newark, CA | 2026-12-08 ~ | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
+| Lucid Motors ✓ | Intern, IT AI Engineering, Summer 2027 🆕 | Internship | Newark, CA | 2026-12-08 ~ | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer 🆕 | Internship | Mountain View, California | 2026-12-07 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8458009) |
 | Relativity Space ✓ | AI Software Engineer I 🆕 | New Grad | Long Beach, California, United States | 2026-12-07 ~ | [Apply](https://boards.greenhouse.io/relativity/jobs/8726261002?gh_jid=8726261002) |
 | Pinterest ✓ | Software Engineer Intern, AI Enablement (USA) 🆕 | Internship | San Francisco, CA, US; Seattle, WA, US | 2026-12-07 ~ | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
@@ -75,9 +79,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Wing ✓ | Machine Learning Engineering Intern, Summer 2027 | Internship | Palo Alto, California | 2026-10-14 ~ | [Apply](https://wing.com/careers/8872479002?gh_jid=8872479002) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-10-13 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8279620) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, AV Planning | Internship | Mountain View, CA, USA | 2026-10-10 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8258070) |
-| Waymo ✓ | 2027 Summer Intern, PhD, Research, Post Training | Internship | Mountain View, CA, USA: San Francisco, CA, USA | 2026-10-10 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257006) |
+| Waymo ✓ | 2027 Summer Intern, PhD, Research, Post Training | Internship | Mountain View, CA, USA; San Francisco, CA, USA | 2026-10-10 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257006) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, World Modeling Evaluation | Internship | Mountain View, CA, USA | 2026-10-10 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8265173) |
-| Wing ✓ | Data Scientist Intern, Summer 2027 | Internship | Palo Alto, California | 2026-10-08 ~ | [Apply](https://wing.com/careers/8872482002?gh_jid=8872482002) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-10-08 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8262154) |
 | Roblox ✓ | [2027] Applied Scientist - PhD Intern | Internship | San Mateo, CA, United States | 2026-10-08 ~ | [Apply](https://careers.roblox.com/jobs/8242621?gh_jid=8242621) |
 | Roblox ✓ | [2027] Data Scientist - PhD Intern | Internship | San Mateo, CA, United States | 2026-10-08 ~ | [Apply](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) |
@@ -104,8 +107,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation | Internship | Mountain View, California, USA | 2026-09-21 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8221851) |
 | Databricks ✓ | AI Engineer – Forward Deployed Engineering (AI FDE) | New Grad | United States | 2026-09-21 ~ | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Learning-Based Behavior for Special Vehicles | Internship | Mountain View, California | 2026-09-18 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8203191) |
-| Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | San Francisco, CA · $58-$62/hour | 2026-09-17 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | New York, NY · $58-$62/hour | 2026-09-17 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
+| Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | San Francisco, CA · $58-$62/hour | 2026-09-17 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Haize Labs ✓ | Research Intern | Internship | New York, NY · $125,000 – $200,000 | 2026-09-16 ~ | [Apply](https://job-boards.greenhouse.io/haizelabs/jobs/4070377008) |
 | Datadog ✓ | Research Science Intern (PhD) | Internship | New York, New York, USA; Pittsburgh, Pennsylvania, USA | 2026-09-15 ~ | [Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics | Internship | Mountain View, CA, USA | 2026-09-14 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8197899) |
@@ -167,7 +170,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 
-## Recently closed — 32 in the last 14 days
+## Recently closed — 33 in the last 14 days
 
 - WeRide — New Grads 2027 - Software Engineer - Perception/Computer Vision
 - Amazon.com Services LLC — Software Development Engineer (Embedded Systems) Early Career - 2027 (US)
@@ -201,12 +204,13 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Applied Intuition — Research Intern - 3D Vision and Generation, Self-Driving
 - Applied Intuition — Research Intern - Reinforcement Learning, Self-Driving
 - Lucid Motors — Intern, AI & Data (Applied AI/Machine Learning), Summer 2027
+- Wing — Data Scientist Intern, Summer 2027
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 429 feeds fetched · 150 open roles · 103.3s.
+Engine (last run): 506 companies · 428 feeds fetched · 153 open roles · 117.4s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
