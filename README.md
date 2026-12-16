@@ -1,16 +1,17 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **152 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **1 new** in the last 48h · **506 companies polled** · updated Dec 15, 2026 at 05:15 UTC.
+A self-updating engine that tracks **151 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **3 new** in the last 48h · **506 companies polled** · updated Dec 16, 2026 at 01:18 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
 > Legend: **✓** = employer has an H-1B track record in USCIS data · **🆕** = seen in the last 48h · dates marked **~** are estimated from when the engine first saw the role (the source didn't publish one). Sponsorship signals are detected from posting text and USCIS history — strong hints, not guarantees. Always confirm on the source posting.
 
 
-## Cybersecurity (15 open)
+## Cybersecurity (16 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
+| Roblox ✓ | [2027] Security Software Engineer, Early Career 🆕 | New Grad | San Mateo, CA, United States | 2026-12-16 ~ | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | Labelbox ✓ | Cyber Security Intern (contract) | Internship | Remote, United States | 2026-12-03 ~ | [Apply](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) |
 | Snorkel AI ✓ | Research Internship — Open Benchmarks Red Team | Internship | San Francisco, CA (Hybrid) | 2026-12-01 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004) |
 | Robinhood ✓ | Corporate Systems Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-01 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
@@ -27,10 +28,11 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Prophet Security ✓ | Software Engineer, Backend Intern | Internship | Palo Alto (In office) | 2026-08-25 | [Apply](https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612/application) |
 | Palantir ✓ | Information Security Engineer, Internship | Internship | New York, NY | 2022-08-03 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
 
-## AI/ML (137 open)
+## AI/ML (135 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
+| Roblox ✓ | [2027] Machine Learning Engineer, Early Career 🆕 | New Grad | San Mateo, CA, United States | 2026-12-16 ~ | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Internship | Mountain View, CA, USA | 2026-12-11 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training | Internship | Mountain View, California, United States | 2026-12-11 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8283558) |
 | Truveta ✓ | ML PhD Intern - LLMs & Generative AI | Internship | Seattle, WA | 2026-12-11 ~ | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6290567004) |
@@ -79,7 +81,6 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning | Internship | Mountain View, CA, USA | 2026-10-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8301854) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Semantics | Internship | Mountain View, California, USA | 2026-10-15 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8244128) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-10-13 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8279620) |
-| Waymo ✓ | 2027 Summer Intern, PhD, Research, AV Planning | Internship | Mountain View, CA, USA | 2026-10-10 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8258070) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, Post Training | Internship | Mountain View, CA, USA; San Francisco, CA, USA | 2026-10-10 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257006) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Research, World Modeling Evaluation | Internship | Mountain View, CA, USA | 2026-10-10 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8265173) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-10-08 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8262154) |
@@ -97,7 +98,6 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Pinterest ✓ | PhD Machine Learning Internship 2027 (USA) | Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-10-01 ~ | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform | Internship | Mountain View, CA, USA | 2026-09-30 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8240198) |
 | Waymo ✓ | 2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-09-29 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8237997) |
-| Waymo ✓ | 2027 Summer Intern, MS/PhD, Perception, Machine Learning | Internship | Mountain View, CA, USA | 2026-09-26 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8227411) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning | Internship | Mountain View, CA, USA | 2026-09-25 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8233746) |
 | Scale AI ✓ | Software Engineer, Public Sector - New Grad | New Grad | San Francisco, CA | 2026-09-23 ~ | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4736426005) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Internship | San Francisco, CA, USA | 2026-09-22 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8223735) |
@@ -132,7 +132,6 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Zoox ✓ | AI Engineering Intern, Operational Safety [Summer 2027] | Internship | Foster City, CA | 2026-11-07 | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
 | Zoox ✓ | Data Science Intern [Summer 2027] | Internship | Foster City, CA | 2026-11-06 | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
 | Palantir ✓ | Software Engineer, Internship - Sovereign AI Systems | Internship | New York, NY | 2026-11-05 | [Apply](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
-| Amazon.com Services LLC ✓ | 2027 Applied Scientist Intern, PhD Student Science Recruiting | Internship | Seattle, Washington, USA | 2026-11-05 | [Apply](https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
 | Sierra Space ✓ | Research Intern | Internship | San Francisco, CA | 2026-10-31 | [Apply](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application) |
 | Sierra AI ✓ | Research Intern | Internship | San Francisco, CA | 2026-10-31 | [Apply](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application) |
 | Sierra ✓ | Research Intern | Internship | San Francisco, CA | 2026-10-31 | [Apply](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application) |
@@ -169,10 +168,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 
-## Recently closed — 36 in the last 14 days
+## Recently closed — 37 in the last 14 days
 
-- Nuro — Software Engineer, AI Platform - New Grad
-- Nuro — Software Engineer, AI Platform - Intern
 - ServiceNow — Assoc Security Engineering & Automation Intern
 - ServiceNow — AI Engineering - Software Engineer Internships - Summer 2027 (Masters)
 - ServiceNow — Assoc AI Engineering (Cloud Security Automation) Intern
@@ -207,12 +204,15 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Waymo — 2027 Summer Intern, PhD, Learning-Based Behavior for Special Vehicles
 - Pika — Research Intern (BS/MS/PhD)
 - Coinbase — Employee and Workplace Experience Intern
+- Waymo — 2027 Summer Intern, MS/PhD, Perception, Machine Learning
+- Amazon.com Services LLC — 2027 Applied Scientist Intern, PhD Student Science Recruiting
+- Waymo — 2027 Summer Intern, PhD, Research, AV Planning
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 425 feeds fetched · 152 open roles · 104.7s.
+Engine (last run): 506 companies · 425 feeds fetched · 151 open roles · 106.9s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
