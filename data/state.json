@@ -2,20 +2,6 @@
   "closed": [
     {
       "company": "Amazon.com Services LLC",
-      "posted_at": "2026-10-30",
-      "removed_at": "2026-11-17T22:55:57+00:00",
-      "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
-      "url": "https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us"
-    },
-    {
-      "company": "ServiceNow",
-      "posted_at": "2026-11-13",
-      "removed_at": "2026-11-17T22:55:57+00:00",
-      "title": "Security Engineering & Automation Intern",
-      "url": "https://api.smartrecruiters.com/v1/companies/servicenow/postings/744000161548528"
-    },
-    {
-      "company": "Amazon.com Services LLC",
       "posted_at": "2025-11-17",
       "removed_at": "2026-11-18T04:26:52+00:00",
       "title": "2026 Applied Science Internship - United States, PhD Student Science Recruiting, Frontier AI & Robotics",
@@ -489,29 +475,50 @@
       "removed_at": "2026-12-17T21:17:28+00:00",
       "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003"
+    },
+    {
+      "company": "Waymo",
+      "posted_at": "2026-09-22",
+      "removed_at": "2026-12-18T00:47:48+00:00",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735"
+    },
+    {
+      "company": "Scale AI",
+      "posted_at": "2026-09-04",
+      "removed_at": "2026-12-18T00:47:48+00:00",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
+    },
+    {
+      "company": "Scale AI",
+      "posted_at": "2026-09-23",
+      "removed_at": "2026-12-18T00:47:48+00:00",
+      "title": "Software Engineer, Public Sector - New Grad",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005"
     }
   ],
   "http_cache": {
     "https://api.ashbyhq.com/posting-api/job-board/1x?includeCompensation=true": {
-      "etag": "W/\"job-board:71fb72fd80f5f890cd1674f6efbfdc594d242b0f11564ebbfe7f7bff20380dc6\""
+      "etag": "W/\"job-board:86700a0244a1ccfffcba02b951e647c6dc970c4b2a0e69332d611432a3cf52e3\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/abridge?includeCompensation=true": {
       "etag": "W/\"job-board:88b2bb738c713b1259ac48469691758094cda457990aca802640b4a899f0278d\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/airbyte?includeCompensation=true": {
-      "etag": "W/\"job-board:114a907c26806b5a9ded3954d00c3d13cd28cbcfaf0111860ac7bcfb74a4a546\""
+      "etag": "W/\"job-board:a921525b58d635074dbe9bd26449b4c45f2ce49c06d3e339039758889cc2ea87\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/alchemy?includeCompensation=true": {
       "etag": "W/\"job-board:1a6e6d4d1f28ba9e9b775cbe2694265ca8d57a18b591c9382cdce3c88e3340f1\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/ambiencehealthcare?includeCompensation=true": {
-      "etag": "W/\"job-board:87dab1d256996ae405320650a28bb8a689bd1a47c4f57c018426415f183a8bc3\""
+      "etag": "W/\"job-board:25cf951fd6a52830e712d708b781bf27376cfb402f09de0826ffbd4648553a71\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/anyscale?includeCompensation=true": {
       "etag": "W/\"job-board:7cad0f03dd006c20542efe8d49af35718f2b44acb14e78b50d23d334d0440432\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/applied?includeCompensation=true": {
-      "etag": "W/\"job-board:8a26a7216f57d01364c96c5d85fda5f09996d000696db09440a7f2aef0d60612\""
+      "etag": "W/\"job-board:bcad71cebf9905bb453ab835d541cd193209633b40c3f13968ac34b7f667cbeb\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/artisan?includeCompensation=true": {
       "etag": "W/\"job-board:7e64b22d65565edbdbad8a4f9fd6892a454afabd695ef720ff133de66b799077\""
@@ -532,7 +539,7 @@
       "etag": "W/\"job-board:fd5b490b54722410092cd1f70a6f5bfe2a18cbadf35556be2c6316373aef7648\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/benchling?includeCompensation=true": {
-      "etag": "W/\"job-board:ea0371267712a94de6bf7a41235bab21d2d1a8bb7513311b0726f2e47625cec0\""
+      "etag": "W/\"job-board:89441d31b8057f41112a3f3bda52b351b3fea1ff1d3f02732ed4e6d26846e7ec\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/blacksmith?includeCompensation=true": {
       "etag": "W/\"job-board:7a8bb292f557576e331f2ab831ec6bc950266603b6893df087378a58c5c66bc4\""
@@ -541,7 +548,7 @@
       "etag": "W/\"job-board:970fe7ade9ad8d2b50b7f5f9173789eead8af2ef15876e5fcc73e3b54a0d6944\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/cape?includeCompensation=true": {
-      "etag": "W/\"job-board:484c07ef6556e4aa01c869ec1efc1b6bc0aa3a5203ddf1f4bd38a914c67f73e9\""
+      "etag": "W/\"job-board:5811edc25335c6c207eb149412b9845e534da07e36faa9f6188b8b8cec8080b7\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/cartesia?includeCompensation=true": {
       "etag": "W/\"job-board:cf71e4e9f461dec2922e09eff23a51fabca52b74445860e681e39fb05cdc5c5e\""
@@ -556,19 +563,19 @@
       "etag": "W/\"job-board:367338937fdcac458a9e1d8128c403e9dc7b78d5b489a1e888157018bc5c788d\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/clickup?includeCompensation=true": {
-      "etag": "W/\"job-board:ed35ff608b9218812656752a6121f64a91b17cd4ce5e3330e7441cf608008546\""
+      "etag": "W/\"job-board:69f084b9575528b67a04383d5f395544034e0dcf7a90aa58e288433ce9e08a27\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/cloudzero?includeCompensation=true": {
       "etag": "W/\"job-board:2b25198eb36b57a257e6d143965e21a9a59b26dae72391e1cbbad758a8d1b224\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/coderabbit?includeCompensation=true": {
-      "etag": "W/\"job-board:41d7c477a8bdec4512de9528ee015fd4e6915b7903cd65d310eac948387a8f1d\""
+      "etag": "W/\"job-board:2863750c065a571ab987825ad4f5ce5ab6f28fc04350f880bf7780eca1e2d88d\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/cognition?includeCompensation=true": {
-      "etag": "W/\"job-board:d574d75caa808c9a7b5da91a77c0a2b9cd7bb5d730a58bf3992ea361f5442aee\""
+      "etag": "W/\"job-board:9f8faff7e2de5a93a9862a17452f0ff384e8f67fd93f63d7b62c6238ea98cae4\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true": {
-      "etag": "W/\"job-board:1fe4666491744d520483f6b02e5ea1cae381fb281fef89f54ddcdaeb996b0498\""
+      "etag": "W/\"job-board:73a6d96b2548119f6b0b2c60179db6a43ba073de8d8e51f7bdfa95bc730bfdca\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/color-health?includeCompensation=true": {
       "etag": "W/\"job-board:84d122d28db2f13e6bf02ed1dff2b262730f563d08f176684da09ea3ec051e8c\""
@@ -589,7 +596,7 @@
       "etag": "W/\"job-board:41e23542030de0354450a5cb5a0f723dcb473d3d86c4fcbe5bd02a6486d2d0c5\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/dave?includeCompensation=true": {
-      "etag": "W/\"job-board:e9bd6563bdd853093e61dc1acf192ade3534e3944550e254c543b1ab9ab78170\""
+      "etag": "W/\"job-board:41c40c049436a31d2fe283ea47e8394ab0a289de632a4ff41358120eed9c8621\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/davidenergy?includeCompensation=true": {
       "etag": "W/\"job-board:5b5b1c2d76c6764441281f00281b58dc5d7cf040817c1e1f1aa94a8173ec2a42\""
@@ -610,7 +617,7 @@
       "etag": "W/\"job-board:df3be59226edb7ead2972aca40cf60698a249dc30dee2152c5ce7408c6e5c4c8\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/docker?includeCompensation=true": {
-      "etag": "W/\"job-board:e6ef5f9db4c15f158708abd38119da5ba3bb2724c51e33edc5ab8185a128bca4\""
+      "etag": "W/\"job-board:0af5130fefd8899e22368d07df1d5315ce0521ba93368e55ad72634f236ef927\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/drata?includeCompensation=true": {
       "etag": "W/\"job-board:8fb37e0fbd23c44ad59c0c02ce73bac2c05cb157382cdfb9cc244bd1adc02bb6\""
@@ -628,7 +635,7 @@
       "etag": "W/\"job-board:e930e13c500339d9688dba708967d314e29e5161d53db8eb7b49590d60f5603d\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/factory?includeCompensation=true": {
-      "etag": "W/\"job-board:85e7ca49216ec1a2f11fce27e06cbdcc71d57a8dfdb153f62e0acb392d1263bc\""
+      "etag": "W/\"job-board:dee46c330532f288058ee17f515f79f4d31a46eaaf1e1150409fa5b5dec19f5f\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/fiddler-ai?includeCompensation=true": {
       "etag": "W/\"job-board:7a49267add703cc31c22773f1cee35d4747fb3da943a038d09257327e7d7fa7c\""
@@ -637,7 +644,7 @@
       "etag": "W/\"job-board:c5196b420a7bbe2360209af0cd924b7fa274454cad06d6f793fa7238690de428\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/fireworks?includeCompensation=true": {
-      "etag": "W/\"job-board:de5a4649e212d273671c86e359e1b2d2bb87cd9012fb3085948c9098f02f4ab2\""
+      "etag": "W/\"job-board:4ae40694664a4b3eab8d9f9b62c850ae378933fcc69a8893472342608df20204\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/flux?includeCompensation=true": {
       "etag": "W/\"job-board:b1ffa37a01ec5d106e0ced564c846d7036d7886dda96413ef8892f521853f427\""
@@ -667,7 +674,7 @@
       "etag": "W/\"job-board:a61b6a556aa6e2bab604eab41ef288f27de74c36034d530b6ff745e06d3d09ee\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/harvey?includeCompensation=true": {
-      "etag": "W/\"job-board:61f9877ec9a175ea68971b7cb035494037a33163c8d40c6ade7b51260b08f7e7\""
+      "etag": "W/\"job-board:8bffce88d2c9de53080795582987dd8338e63b33cc93725ba4827f6517003111\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/headway?includeCompensation=true": {
       "etag": "W/\"job-board:c45836b06ba17db704a913c5812394e2dbc8648d08fa1942b956ad6d0415eeaa\""
@@ -685,7 +692,7 @@
       "etag": "W/\"job-board:ef66b954956e271bc145003a212086671504774ac23f076a2f51519cd5971707\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/hims-and-hers?includeCompensation=true": {
-      "etag": "W/\"job-board:e6b458bf80138b548c44f07958753e59b930b9472a5af7d656ad66a6b45dfcfb\""
+      "etag": "W/\"job-board:1ebd9aa1a9ff2451655151916da3c5e0fd333bc5935e6b473c43a2a94c26d7ef\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/horizon3ai?includeCompensation=true": {
       "etag": "W/\"job-board:36a8f448082d8a62ec363f33a058ce236b4300780225ce555f60bcaacca7d6da\""
@@ -694,7 +701,7 @@
       "etag": "W/\"job-board:ca9030098b53aec20d6144c0d8962f402662c842499dbbaf6e23398e09d85193\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/illumio?includeCompensation=true": {
-      "etag": "W/\"job-board:e77058b7c49d979140d7df9268827acfba60ad3c63b6deb9546e73e5a52b9b02\""
+      "etag": "W/\"job-board:3d81bb943fd73d873e9c834c43cdc4c91035c0ab55f0fa8be3a0c11373afae8e\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/influxdata?includeCompensation=true": {
       "etag": "W/\"job-board:a4cbd7ae4020fcdbc3cca2273c2deb5f6d65c1325c5a1598e28176d09debeb50\""
@@ -703,7 +710,7 @@
       "etag": "W/\"job-board:ea55c92c8c2ea1450321873ebededf78c64709422c3af94f86ce4a223377e7a0\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/insitro?includeCompensation=true": {
-      "etag": "W/\"job-board:838cef3a7e718b2e2dccc27d7152d09f13efdf88ea614629376672058a56eb5d\""
+      "etag": "W/\"job-board:f772386b92a2abe91f6a1360054277d1ea85571e5db5027212ba6e3fceedfd8a\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/isometric?includeCompensation=true": {
       "etag": "W/\"job-board:6d201556622c0babfdec365259a1f31eaa2f15699f404c542f4bae5870822dd3\""
@@ -721,7 +728,7 @@
       "etag": "W/\"job-board:06498b53d91468d9b2372e84df7ba5b5fb364f4165807a23357efd99cc4ff05f\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/langchain?includeCompensation=true": {
-      "etag": "W/\"job-board:20a50164855a3be6090f7059d4cc7a578eb2c850694b655ac55a290bc5489359\""
+      "etag": "W/\"job-board:36a774be9cecd26bc71b32bcc93fd65831c17dcf937be11096aa36928f193418\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/latchbio?includeCompensation=true": {
       "etag": "W/\"job-board:9cbf38df0b2c1600cfa7b03ed2f72d022cb77355badacddfc775b53e4394028a\""
@@ -739,7 +746,7 @@
       "etag": "W/\"job-board:f0d36e4f31da964202fb12cdefb8e9c6fd52c2084fcef63ed5d1ea580ca6ec92\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/lorikeet?includeCompensation=true": {
-      "etag": "W/\"job-board:d8a4be561e88c203a30c90c34a651fa0b4b61497d78e49945105f9bebb23539a\""
+      "etag": "W/\"job-board:581e920d5125729d1b9ddc3d6acfaef707e4228066abeb8558d9cd3c12dd5d96\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/lumaai?includeCompensation=true": {
       "etag": "W/\"job-board:0a8e026f8ebb2eb5d94441256521fc19a5631d2243b093bcc900aae70e993827\""
@@ -766,7 +773,7 @@
       "etag": "W/\"job-board:41211edef41ab050c3ff5cf627a1add28fe9b9d7769d8187ffc843b47f771a2c\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/modal?includeCompensation=true": {
-      "etag": "W/\"job-board:b742edfe71d5d98de720663cdd4f16dabdcf2869c0436696e010a720439ab155\""
+      "etag": "W/\"job-board:3680f5c0106152834abc8631b784b88406fbb9b1fc79dcfa543a479c68313483\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/moderntreasury?includeCompensation=true": {
       "etag": "W/\"job-board:bbcea55062008ee02c4830ed347086567fbb78980802b381ebf063bfae402ee7\""
@@ -781,7 +788,7 @@
       "etag": "W/\"job-board:4208d49561e91c96385484000f4ad4c4fcf400735c5e8f9de0447e35adf1ee8a\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/nabla?includeCompensation=true": {
-      "etag": "W/\"job-board:fe5a1b16e8c1f21619013a82a5acdb1e7d17dc95a761e498092bb511d69cb072\""
+      "etag": "W/\"job-board:e38da8ea2df30fb007e014383d51b54457e4b938a69f541ac56b9c973667679e\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/namespace?includeCompensation=true": {
       "etag": "W/\"job-board:cc68a79ad1c20f292c6e9ffc2d07e42c3ca7bf03030a5428dd3b4440a45a5a6e\""
@@ -796,7 +803,7 @@
       "etag": "W/\"job-board:96b2cfb8006a07455dbb08f7c88d0451ac491816f00badc436a96a32b7c00d4e\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/notion?includeCompensation=true": {
-      "etag": "W/\"job-board:cb9d0fb9092195723956d4d31ae480fc35c176163bb3f3fc1f17c6b34d7caddb\""
+      "etag": "W/\"job-board:d8305002ad1b0ed5d8b3f1562c346fd0d4cce0e26d2f57df499ef2facdd913fd\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/nudgesecurity?includeCompensation=true": {
       "etag": "W/\"job-board:29f15fda12bef55223633980d484990f83c1ab9e56311229b73bd6e1128205ce\""
@@ -808,7 +815,7 @@
       "etag": "W/\"job-board:8388e2557891555b6ede555826c52a34be3a90d935f9e491ef26c8ea57e31825\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true": {
-      "etag": "W/\"job-board:ecdc6eddd912642e6b411704899914731c5f997f3b4eca0f8ea496e93e58973c\""
+      "etag": "W/\"job-board:e69e1f545918ab07ffe8aeb27359eb1a314e258bdd026687c4b946e5f6c57239\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/openevidence?includeCompensation=true": {
       "etag": "W/\"job-board:b004f4dd100c09f3184c395fe581a5d0546218d0add4759eb757dbdf5decf085\""
@@ -826,10 +833,10 @@
       "etag": "W/\"job-board:256c8e5df6993cf3676b3ae7227c4f0b5a9ac6c353f1da80a51b8b97538f7909\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/paxos?includeCompensation=true": {
-      "etag": "W/\"job-board:e8fa5863fe06606a452c47565cba9d977f0099d0b290a7af68d8b4ea51af37af\""
+      "etag": "W/\"job-board:33a33441f25c861fbf577004116b85aced4a702cf02e5dfb85d31cac62ab2590\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/perplexity?includeCompensation=true": {
-      "etag": "W/\"job-board:9ef1c712b945b3fcaae688d8c47d1f7678e411ba18bc083e415c15315dcadcb9\""
+      "etag": "W/\"job-board:e1f237220c9859c0dfe8d0a83b8dfa580771428681486b282e22f67dfbd16010\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/persona?includeCompensation=true": {
       "etag": "W/\"job-board:b99552af74d4bd9d1941872686789261f3a176c658af06e334ed90b584ba9557\""
@@ -838,22 +845,22 @@
       "etag": "W/\"job-board:8cfabf327195dad43150f4829a9bb54694dd0c33711af3e685bfa6cc7c00536b\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/pika?includeCompensation=true": {
-      "etag": "W/\"job-board:36b6bc344c42647b577e557e4d0cf2a36cb4c76fae0196e4f0409c4c543f06de\""
+      "etag": "W/\"job-board:268d816a4e06691515050e0253e8005b73d24a0d1ce8782ace98e89180306ac9\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/pinecone?includeCompensation=true": {
       "etag": "W/\"job-board:3e56e6936319361100d2a7588b9c09ea1707f53e8165fa753bfa715d410e425e\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/plaid?includeCompensation=true": {
-      "etag": "W/\"job-board:bebcce8dd7f075f23bca4e5ebc2751499226a63b53706cd456b740d3d6321ed9\""
+      "etag": "W/\"job-board:7f1cb1e410ae6a567ea9483a266d1a1dbb1bcaabdec923efc749c68041d069fe\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/poolside?includeCompensation=true": {
       "etag": "W/\"job-board:18cb8fec54657b2c0a14d7548f8fb1af6cda67342799c4ceabfb722c4f446473\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/poshmark?includeCompensation=true": {
-      "etag": "W/\"job-board:278baa191d20caf26fb3b1e810801a815687524bb0f5d13ca19dde557bcbd6c5\""
+      "etag": "W/\"job-board:1f4c2c1f41d861180d7681fe6cc11c09d3c4aca79bd33e43128c43de02d8282d\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/posthog?includeCompensation=true": {
-      "etag": "W/\"job-board:8295923c0290b6a253cd543d1d509a7c6c40da8c05ed1a4f9f46121c135fbf91\""
+      "etag": "W/\"job-board:f3752fa138c63291a895b177abf8c46d8695516ea131df5f2cf6f4b023a916a6\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/prefect?includeCompensation=true": {
       "etag": "W/\"job-board:7305fccd354d34483e0d7601405bd8058dea29ea6fd91047ac2199b982245dec\""
@@ -877,7 +884,7 @@
       "etag": "W/\"job-board:1858f086333009f00ab0a3cd9e4c6a93fcd81bc48864e2aa601d25d490b9eebc\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true": {
-      "etag": "W/\"job-board:b9eb74607363ae97eb54625c4ddfa62a3ee51c0d9457667d5575219a0c365695\""
+      "etag": "W/\"job-board:88fa0d11771aacb029a3e3e1334d8d344220e0a4969937af603ebb84aa785666\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/rasa?includeCompensation=true": {
       "etag": "W/\"job-board:1e1973e6753be9f449bbdfc014d2c5be631abcefd02893b6540048c8d349dad5\""
@@ -889,7 +896,7 @@
       "etag": "W/\"job-board:bf0d184814862028db450923a4be1fed2ce1862c91d2c37adfbea54e6abc3460\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/reflectionai?includeCompensation=true": {
-      "etag": "W/\"job-board:4233adbca8bc3fb99555b15a8232220a5189167e49354b3e3c38799f977fb008\""
+      "etag": "W/\"job-board:e2ded584239d238fa0846024abe5252269ec436ea3d013eb828f2d6fddff531a\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/reliable-robotics?includeCompensation=true": {
       "etag": "W/\"job-board:7b9afe46cea09a90f80b2db43a404510f6e347b1ccd2076e105c347eb1a43462\""
@@ -898,7 +905,7 @@
       "etag": "W/\"job-board:a76513b10eff04b050e99374e1e2df82acb9e2508ddefbe3894a64f2dab3f296\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/replit?includeCompensation=true": {
-      "etag": "W/\"job-board:e986bdfde0a6379524bd49f156426e1f550a85c868c878f63b593ba664bd190c\""
+      "etag": "W/\"job-board:0b5d71302ac7efc43aef0209b4d34929a8ed017ba26df302d6baf9362b4d48dd\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/resend?includeCompensation=true": {
       "etag": "W/\"job-board:12691481e4570753967cb674ad7889d558d3047a56700753793280bce9190a0f\""
@@ -922,7 +929,7 @@
       "etag": "W/\"job-board:268bdaa70a6ca2349dc1a44207819dfb0b6b3cc19c4c55d9bb36df5bdc4765db\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/saronic?includeCompensation=true": {
-      "etag": "W/\"job-board:8fb1b818f2ef70d27f2306daef7c68d8ba26031a95f64987093d32a3817b34f6\""
+      "etag": "W/\"job-board:bf0788466c3d0556dcaf888138a83058c6647d992db07a1e6558d6f119fb7284\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/semgrep?includeCompensation=true": {
       "etag": "W/\"job-board:5c73812a2ce9ce387552c8d5b31415dbe8198c16b0da28e1a9a641b867d9b7d4\""
@@ -934,13 +941,13 @@
       "etag": "W/\"job-board:2b557f25ed6c53feb1b16596ea051635195a4ec28e2d6c75c63ba624f9b70c08\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/skydio?includeCompensation=true": {
-      "etag": "W/\"job-board:05f8709542a2ee723cbe1bb0cdcf0addb1b38b4b50e8551a5bd217d93d4ff31f\""
+      "etag": "W/\"job-board:dbe6f885eb037b8bdccabce824a40f138abd41dea6d228729e4c0f8c0ec8ce60\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/skyflow?includeCompensation=true": {
       "etag": "W/\"job-board:a257371252be3fd9dd694435f7e592169014835c7d49213cf3be9f120bffc8a3\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true": {
-      "etag": "W/\"job-board:d42d94ad16ea2da3787a6b2fe58cba824764e7d3266ed600cd2d2abb162c9387\""
+      "etag": "W/\"job-board:ac5a7edb7a4b17c8a21d41e89b1081a214a743a25e95dfd4e79ecfaa1b16271f\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/spade?includeCompensation=true": {
       "etag": "W/\"job-board:6777b181ee3988d275f3b631371ebc24ac6a95390011e09406a436e3e923d4b9\""
@@ -952,7 +959,7 @@
       "etag": "W/\"job-board:23a3a9db6d48de175f1276c10eccc05f884f7da821f4f79dd6c1906a86ab9ab7\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/substack?includeCompensation=true": {
-      "etag": "W/\"job-board:0086155689234f47fddc6062dcb59e400a5d6380c8122331696fc5ad59c851f1\""
+      "etag": "W/\"job-board:3c663c6effccadff1f473de199ad2007e089a0f54ddb6086e677c2367a25f689\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/suno?includeCompensation=true": {
       "etag": "W/\"job-board:ae0763bfc6e2ea3577100c16df5cf89f7865a030354de39ff334bd70d87bf9ea\""
@@ -979,7 +986,7 @@
       "etag": "W/\"job-board:c7cac6b9c2016c26e2985fc6290068f7ff4dc445a49582a192b34b611b64788d\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/trm-labs?includeCompensation=true": {
-      "etag": "W/\"job-board:d241d191e9c9e18e2926529799286eada190ad2b44a9fffe5ec01478ded85097\""
+      "etag": "W/\"job-board:8092fc5da45544f27e6abf127549f00374f84f6a869977af698e04439e2dc2c4\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/twelve?includeCompensation=true": {
       "etag": "W/\"job-board:e222ff1f0d01b481f6b5d26c10ce81b835827c30ae90c564d981ec5e79ccc7a7\""
@@ -994,7 +1001,7 @@
       "etag": "W/\"job-board:7c54a59adf1ba0d1092bb8c13b81189600f0aeb2f7a58bbac3e5312b1dcc8fe6\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/vanta?includeCompensation=true": {
-      "etag": "W/\"job-board:7f4bfbd2d9d587ce2e6a802b7487e825c375df89a0d9faf5e3b8f3cf8f0fe93d\""
+      "etag": "W/\"job-board:b52741acf3af2298cac51914f10fccdfa184baa57987a17d0edcf08dfe286eda\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/vantage?includeCompensation=true": {
       "etag": "W/\"job-board:270813c2e7463733b45ab38bbcfdd1871267c54e426b41a104d8d2bf6c768b46\""
@@ -1015,7 +1022,7 @@
       "etag": "W/\"job-board:1df806e6bf98ac19c0c433c78e2139f067c604718496700a9ff12ae4953483c9\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/workos?includeCompensation=true": {
-      "etag": "W/\"job-board:0c14e9b30c7e4abd06c81118bf7d3a29f9b6270fe7a0dd218f2de187b54cecf7\""
+      "etag": "W/\"job-board:9c18741ec2ca466afca764cdaeb7df6085e1ec78f5ce98a7021dee7383dbada2\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/writer?includeCompensation=true": {
       "etag": "W/\"job-board:350566fe319ce1e286b45acf356ed2a0c70838959857e5dc0716212f09947818\""
@@ -1024,7 +1031,7 @@
       "etag": "W/\"job-board:87a4ecf3b9a1b51e096b6f7236a15cb378724e16b3d96232f482f985e903bc0c\""
     },
     "https://api.ashbyhq.com/posting-api/job-board/zip?includeCompensation=true": {
-      "etag": "W/\"job-board:2d59765b8a3b4fc2a8b0053a8d06e7bba38e8b8e1952954d4fe2473360181046\""
+      "etag": "W/\"job-board:e0f2fc658ed869b740b7ea1380154055e4bf3e7c47feed6070067245749d81f0\""
     },
     "https://api.lever.co/v0/postings/100ms?mode=json": {
       "etag": "W/\"18a8b-dIsbUCB08qk1qwXNi5OtN1SOXyQ\""
@@ -1045,10 +1052,10 @@
       "etag": "W/\"3619-7UjEJGu9TCo3TJ0u/z+vOIXcd/U\""
     },
     "https://api.lever.co/v0/postings/arcadia?mode=json": {
-      "etag": "W/\"3589c-BJtbsfZfF2Z0F1XrWcw4Qzvfc7c\""
+      "etag": "W/\"39684-DQZhtzfc9TGJJEhnY+nm52U6c3I\""
     },
     "https://api.lever.co/v0/postings/atomcomputing?mode=json": {
-      "etag": "W/\"60a5f-/y68gL4DOW5vKCOJMe6DffT1P08\""
+      "etag": "W/\"62890-K6sPZiiR9K49WnL1SNuyLkHlpqA\""
     },
     "https://api.lever.co/v0/postings/balbix?mode=json": {
       "etag": "W/\"21241-o2novfdaIQjOOPqsBR4i8Dej+rc\""
@@ -1072,7 +1079,7 @@
       "etag": "W/\"1b730-aSg+PXbrzT+GO2hiSLMuHdcLMZ8\""
     },
     "https://api.lever.co/v0/postings/dexterity?mode=json": {
-      "etag": "W/\"207bc-O+eJGHvOdk5qFzLv9V+Abl+XEgk\""
+      "etag": "W/\"21244-oe04xqzD4+4koY2p7L9GbxkdwvY\""
     },
     "https://api.lever.co/v0/postings/dwolla?mode=json": {
       "etag": "W/\"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w\""
@@ -1087,16 +1094,16 @@
       "etag": "W/\"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w\""
     },
     "https://api.lever.co/v0/postings/hermeus?mode=json": {
-      "etag": "W/\"1288a9-R032lOlS4gdQ/+DxBFbfXSynXDI\""
+      "etag": "W/\"12c894-VWhDXl20fB90F35RXBkOcYUz1dk\""
     },
     "https://api.lever.co/v0/postings/includedhealth?mode=json": {
-      "etag": "W/\"5dc74-Y5MKBTKC+Ocy2m8xPYtqxaPpWy4\""
+      "etag": "W/\"58fcd-97T1e3AtcW+iwShuWHiiE0TgeX4\""
     },
     "https://api.lever.co/v0/postings/levelai?mode=json": {
       "etag": "W/\"3732e-cRtSiwiBnbXSQio/cApnxaTzwu0\""
     },
     "https://api.lever.co/v0/postings/lyrahealth?mode=json": {
-      "etag": "W/\"6080e4-uHfHp12z3MWN333/3/uq2ZoUjkE\""
+      "etag": "W/\"60d072-/Z2RStQGTTGx2Ph/4Yv1slY2hWU\""
     },
     "https://api.lever.co/v0/postings/merlinlabs?mode=json": {
       "etag": "W/\"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w\""
@@ -1120,7 +1127,7 @@
       "etag": "W/\"508a9-zIQ4UqGRhQcIM1wJZy6bGpXg7WY\""
     },
     "https://api.lever.co/v0/postings/palantir?mode=json": {
-      "etag": "W/\"5e7821-Zc9sWR8ezPlO176Vn1pQykf3Wso\""
+      "etag": "W/\"5e7837-ZE9pfSfFaZ9HcwiPUQ5bCcidTSE\""
     },
     "https://api.lever.co/v0/postings/picus?mode=json": {
       "etag": "W/\"54816-sKBJbMHf6gy4R8EdtsXAwIqLtbs\""
@@ -1135,7 +1142,7 @@
       "etag": "W/\"5c327-hKus45HAEJFaJcXkAm2Gf8yS5AA\""
     },
     "https://api.lever.co/v0/postings/rigetti?mode=json": {
-      "etag": "W/\"3ce1f-wv+G3Jx+F5p1A1wDAC2oj6SSKnI\""
+      "etag": "W/\"3d589-atxLorCLhGzEL02+KCrKovIviDU\""
     },
     "https://api.lever.co/v0/postings/ro?mode=json": {
       "etag": "W/\"cc1ad-TqxOkyn7ZM+2roG/2Zh8sPsRh30\""
@@ -1180,7 +1187,7 @@
       "etag": "W/\"2d53c-LWzO8teYmRThJOnH0rEu2uys0gw\""
     },
     "https://api.lever.co/v0/postings/zoox?mode=json": {
-      "etag": "W/\"2b5bd5-BF+EL1mKfnCasqziaUNYSMZga2U\""
+      "etag": "W/\"2b3fb1-zNI8rJh31EWJgDJ/IflPy5cdVS4\""
     },
     "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0": {
       "etag": "W/\"4da4a-EDdBLW1tR2V+8Cj8Vye6qsRcqYk\""
@@ -1327,16 +1334,16 @@
       "etag": "W/\"34-9OOhSVEDROgIrhGdnm+aEVKWBd8\""
     },
     "https://api.smartrecruiters.com/v1/companies/westerndigital/postings?limit=100&offset=0": {
-      "etag": "W/\"4a4f1-nsO59Tj3FQ3tBQSRzkX5m4egW3s\""
+      "etag": "W/\"4a6a8-3Q+wwZXnTwgtXhDLVcL1GvFMu10\""
     },
     "https://api.smartrecruiters.com/v1/companies/westerndigital/postings?limit=100&offset=100": {
-      "etag": "W/\"48a86-X0BrPSD5+LYPUcbYrwnlFNqmSDo\""
+      "etag": "W/\"488fa-Z0I1rQO5ctKD05jaE2vLboWp9LI\""
     },
     "https://api.smartrecruiters.com/v1/companies/westerndigital/postings?limit=100&offset=200": {
-      "etag": "W/\"48d4d-w/Oi+xTJZc3c2dM8ibeG+hbteRc\""
+      "etag": "W/\"48d8a-An/cyU+RsO2aW1Wg0U16Rk60sEU\""
     },
     "https://api.smartrecruiters.com/v1/companies/westerndigital/postings?limit=100&offset=300": {
-      "etag": "W/\"26f32-YpVRhTZH4QD/ga2Dig78PAmaQnY\""
+      "etag": "W/\"286a5-cum6KvijSnhIoNRPtHmZWMGbiMI\""
     },
     "https://boards-api.greenhouse.io/v1/boards/6sense/jobs?content=true": {
       "etag": "W/\"1f0cad7a56e85d320f7ee130663c58a0\""
@@ -1345,16 +1352,16 @@
       "etag": "W/\"c36d0dbb704ef82e43d61fb38e80e547\""
     },
     "https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true": {
-      "etag": "W/\"abefa25d0fde8bf83f219d3dc6144efa\""
+      "etag": "W/\"173ccb8253f7294dc7a14b09239e962b\""
     },
     "https://boards-api.greenhouse.io/v1/boards/affirm/jobs?content=true": {
-      "etag": "W/\"c2bc8258ad9103805d09d873743722a8\""
+      "etag": "W/\"3c752054d21418d44aba5f88aba424a2\""
     },
     "https://boards-api.greenhouse.io/v1/boards/agilityrobotics/jobs?content=true": {
-      "etag": "W/\"7884b41e675323f5f32b6250dc38e945\""
+      "etag": "W/\"ca89e505ad1eb1b7c17a9adc01cd003c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true": {
-      "etag": "W/\"97fd9e780f9237a2af93d89ecf63a413\""
+      "etag": "W/\"a8c4b894e77e86f38a044e0542eda492\""
     },
     "https://boards-api.greenhouse.io/v1/boards/airtable/jobs?content=true": {
       "etag": "W/\"3c928220cfc570002c2360ab2a6be7f1\""
@@ -1369,22 +1376,22 @@
       "etag": "W/\"ffa26bc7519f2edb63c7d3fc4cd08e14\""
     },
     "https://boards-api.greenhouse.io/v1/boards/alpaca/jobs?content=true": {
-      "etag": "W/\"64e761edd4901c4ab5a468ed482960c2\""
+      "etag": "W/\"d30de46bc94c75ab2665d9ea90923327\""
     },
     "https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true": {
       "etag": "W/\"aadfbc231a6de9c077788d4370d68bb4\""
     },
     "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true": {
-      "etag": "W/\"6668102b912e1c6c36710e198c5a01bd\""
+      "etag": "W/\"d684cad9c6c4a49ab9b32dc27e9940d4\""
     },
     "https://boards-api.greenhouse.io/v1/boards/antora/jobs?content=true": {
-      "etag": "W/\"4b4821216e7c9f03d5a0510a238237de\""
+      "etag": "W/\"69da936b2b18564a31e5a54c8f2ad45f\""
     },
     "https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true": {
       "etag": "W/\"cba0ef8c702fb2453cc9c53a197c5bfd\""
     },
     "https://boards-api.greenhouse.io/v1/boards/apptronik/jobs?content=true": {
-      "etag": "W/\"ee74c34dbdbba02a7a6f3c8f8f78f484\""
+      "etag": "W/\"679f0ac276e224e46ed447ad120da242\""
     },
     "https://boards-api.greenhouse.io/v1/boards/archer/jobs?content=true": {
       "etag": "W/\"bc7593db4b4c00248f859920b7e96227\""
@@ -1396,16 +1403,16 @@
       "etag": "W/\"3d32d381355410e1e6350894cc0a46cd\""
     },
     "https://boards-api.greenhouse.io/v1/boards/asana/jobs?content=true": {
-      "etag": "W/\"a3fa76dd9c5ca055002fa17885735340\""
+      "etag": "W/\"a56c8d4033e11cef0ad6ac9e952dc4fc\""
     },
     "https://boards-api.greenhouse.io/v1/boards/assemblyai/jobs?content=true": {
       "etag": "W/\"32b46b5e3cc689959ad36dd6fa7df255\""
     },
     "https://boards-api.greenhouse.io/v1/boards/asteralabs/jobs?content=true": {
-      "etag": "W/\"546d0229277645937297f8a88c023887\""
+      "etag": "W/\"881eb299fc52a5814f0a2518ae3e716f\""
     },
     "https://boards-api.greenhouse.io/v1/boards/axiom/jobs?content=true": {
-      "etag": "W/\"c7216be88c9b20ad25946ec7ca36c097\""
+      "etag": "W/\"10efca4967d1c803ab27ef6eab8f99a0\""
     },
     "https://boards-api.greenhouse.io/v1/boards/axonius/jobs?content=true": {
       "etag": "W/\"f0b197249274e5e0f4d5d4971f9f4971\""
@@ -1420,16 +1427,16 @@
       "etag": "W/\"32b0be440de62e59762557a8fcaa8438\""
     },
     "https://boards-api.greenhouse.io/v1/boards/braze/jobs?content=true": {
-      "etag": "W/\"9b217d738ba5e8f15dc7207c8893f757\""
+      "etag": "W/\"85652d8f313345def52d79aa09ca9f3c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/brex/jobs?content=true": {
-      "etag": "W/\"7143460ed336e0dbd73b6f5d390db42b\""
+      "etag": "W/\"b2fdd330ef645b91ae64a9b31ebf8980\""
     },
     "https://boards-api.greenhouse.io/v1/boards/brinqa/jobs?content=true": {
       "etag": "W/\"e4af8b011071c72b8d1d20b2ffb72cd7\""
     },
     "https://boards-api.greenhouse.io/v1/boards/bugcrowd/jobs?content=true": {
-      "etag": "W/\"bec4e865338ee8663cc53a2284c35d22\""
+      "etag": "W/\"9b69513859cdd2188d815492ac5f0760\""
     },
     "https://boards-api.greenhouse.io/v1/boards/buildkite/jobs?content=true": {
       "etag": "W/\"473a0d8ad3d2eff2a5745b7b0b325b6b\""
@@ -1438,22 +1445,22 @@
       "etag": "W/\"68c3d10535d905cb1e051384dc4842b5\""
     },
     "https://boards-api.greenhouse.io/v1/boards/carta/jobs?content=true": {
-      "etag": "W/\"13efc7b9555574975e672c2cd99db51d\""
+      "etag": "W/\"29d30a2f96e10006dd48fb7a519e8974\""
     },
     "https://boards-api.greenhouse.io/v1/boards/censys/jobs?content=true": {
       "etag": "W/\"8067f028ef907fb6503c9980b1531759\""
     },
     "https://boards-api.greenhouse.io/v1/boards/chainguard/jobs?content=true": {
-      "etag": "W/\"28cf09dd8b87031ac7bcd670787a0294\""
+      "etag": "W/\"b072ad6d0a18346b506ddc8480cfbb74\""
     },
     "https://boards-api.greenhouse.io/v1/boards/chaosindustries/jobs?content=true": {
       "etag": "W/\"20224ff9e4720f9adb67698a09741e33\""
     },
     "https://boards-api.greenhouse.io/v1/boards/chargepoint/jobs?content=true": {
-      "etag": "W/\"3dd0f7ab66cf8e6e6c245f87504ee846\""
+      "etag": "W/\"23039fdacd26a6967dd4b4578b7a34ab\""
     },
     "https://boards-api.greenhouse.io/v1/boards/chime/jobs?content=true": {
-      "etag": "W/\"12d6f9e10f908245a6d3894ce290e3de\""
+      "etag": "W/\"f7b4640497821cb659477b8f08520732\""
     },
     "https://boards-api.greenhouse.io/v1/boards/circleci/jobs?content=true": {
       "etag": "W/\"39220a0feac7c99cb584133b73767e07\""
@@ -1462,7 +1469,7 @@
       "etag": "W/\"eb71d06e21d940cc458e1a8b4051212c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true": {
-      "etag": "W/\"41e978c8cab406d023c38b622b541407\""
+      "etag": "W/\"1227b43bd0d05f2a6b021d4c8a331e14\""
     },
     "https://boards-api.greenhouse.io/v1/boards/cloverhealth/jobs?content=true": {
       "etag": "W/\"86b60b9b7a3a73ca120e7b3d8d9752b5\""
@@ -1474,7 +1481,7 @@
       "etag": "W/\"fb431d9a3122675a572bb6ad05d6168b\""
     },
     "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true": {
-      "etag": "W/\"66712b841392e0149abbd48a8b2bbc46\""
+      "etag": "W/\"6ff796473a3f8945a3825d31686c7e82\""
     },
     "https://boards-api.greenhouse.io/v1/boards/comet/jobs?content=true": {
       "etag": "W/\"09aefc0c2d96e9c065aab057f04eaa35\""
@@ -1504,10 +1511,10 @@
       "etag": "W/\"3442cf3228fd5ddd831902e022172ae9\""
     },
     "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true": {
-      "etag": "W/\"f62e104871bdaf772fff397a11f4cc87\""
+      "etag": "W/\"bf7fd5168917b5c59881029c2260b5b9\""
     },
     "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true": {
-      "etag": "W/\"c0aeffcd477479deed17ea2ee573549b\""
+      "etag": "W/\"d7bd302991d1d15f0eec09bfcc91f0f3\""
     },
     "https://boards-api.greenhouse.io/v1/boards/descope/jobs?content=true": {
       "etag": "W/\"17a12b93ae10a36fa75fe28b0e754ee8\""
@@ -1519,10 +1526,10 @@
       "etag": "W/\"0be029f6b41569b15748bd13712b48c6\""
     },
     "https://boards-api.greenhouse.io/v1/boards/discord/jobs?content=true": {
-      "etag": "W/\"e2a408972859cdecfebdfd138fa8df35\""
+      "etag": "W/\"7db6adf6796edb30f2d7d4d33b8bdc9c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/divergent/jobs?content=true": {
-      "etag": "W/\"3070a5b302b65bbe704b6f90833fd2fa\""
+      "etag": "W/\"705f24005722c39c9e7541e938ab1539\""
     },
     "https://boards-api.greenhouse.io/v1/boards/doppel/jobs?content=true": {
       "etag": "W/\"334e70a3ce2baf019ace8182570bea47\""
@@ -1537,22 +1544,22 @@
       "etag": "W/\"f2e3c6ab8a9f60c04753898425034ef2\""
     },
     "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs?content=true": {
-      "etag": "W/\"cc15606449fb5fe8e0d946adab991395\""
+      "etag": "W/\"756e987f13336225f5d2c9edb664f010\""
     },
     "https://boards-api.greenhouse.io/v1/boards/dropzoneai/jobs?content=true": {
       "etag": "W/\"bec5c94c1e21675624508ffc9e510738\""
     },
     "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true": {
-      "etag": "W/\"f9d8da9641266126b40defe053c5e77b\""
+      "etag": "W/\"4e5ecbd6f957ebdb940a558922ec17f0\""
     },
     "https://boards-api.greenhouse.io/v1/boards/endorlabs/jobs?content=true": {
       "etag": "W/\"e2fbff6b0b1d6218ec18e67f4d737ed4\""
     },
     "https://boards-api.greenhouse.io/v1/boards/energyhub/jobs?content=true": {
-      "etag": "W/\"5fb58afb5cac35fcbb4b558e6f97e9b3\""
+      "etag": "W/\"cbc73e45de565ec37a53b4c6c1647d75\""
     },
     "https://boards-api.greenhouse.io/v1/boards/epirus/jobs?content=true": {
-      "etag": "W/\"207270727be9c082d974b7e6cae0c32f\""
+      "etag": "W/\"0ddd9fd8dd785dab1f22b8b54e663ad3\""
     },
     "https://boards-api.greenhouse.io/v1/boards/ess/jobs?content=true": {
       "etag": "W/\"09aefc0c2d96e9c065aab057f04eaa35\""
@@ -1564,13 +1571,13 @@
       "etag": "W/\"5e3d3cc8cd5112918dcccef9e7f48695\""
     },
     "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true": {
-      "etag": "W/\"b5af106fa5987333f4b028d4ebec7ffc\""
+      "etag": "W/\"624eade0ae17af5a696a884b616f63f3\""
     },
     "https://boards-api.greenhouse.io/v1/boards/figment/jobs?content=true": {
       "etag": "W/\"09aefc0c2d96e9c065aab057f04eaa35\""
     },
     "https://boards-api.greenhouse.io/v1/boards/figureai/jobs?content=true": {
-      "etag": "W/\"bdd6b11fd1b247ec86cbdcc7166237a1\""
+      "etag": "W/\"c0748bf768346f5570455e31ee41a7f1\""
     },
     "https://boards-api.greenhouse.io/v1/boards/fireblocks/jobs?content=true": {
       "etag": "W/\"5130b2d09c641a46e302bdf3c43b45f4\""
@@ -1579,13 +1586,13 @@
       "etag": "W/\"ce0486a9da3961bd77a2d8ac7c0fd165\""
     },
     "https://boards-api.greenhouse.io/v1/boards/fivetran/jobs?content=true": {
-      "etag": "W/\"1c77fc7e22a98c9d1f88040676249a05\""
+      "etag": "W/\"5721ed19186ad71eb4e834258e850dca\""
     },
     "https://boards-api.greenhouse.io/v1/boards/formbio/jobs?content=true": {
       "etag": "W/\"d8dea73aa7d11cd718131da013496633\""
     },
     "https://boards-api.greenhouse.io/v1/boards/freenome/jobs?content=true": {
-      "etag": "W/\"14bab478a8d025defcff016eb81e081b\""
+      "etag": "W/\"3c031aa6fa28a4f0ed7777ca0601508b\""
     },
     "https://boards-api.greenhouse.io/v1/boards/galileo/jobs?content=true": {
       "etag": "W/\"370eb18fcdf8a9002c4f582193c65613\""
@@ -1594,13 +1601,13 @@
       "etag": "W/\"4123133cbe670d085303e135e6f77701\""
     },
     "https://boards-api.greenhouse.io/v1/boards/ghost/jobs?content=true": {
-      "etag": "W/\"dbeae1896f8a700a6be1b94486805f0a\""
+      "etag": "W/\"57b6fa1d02e377578f4ac37fc375b3aa\""
     },
     "https://boards-api.greenhouse.io/v1/boards/ginkgobioworks/jobs?content=true": {
       "etag": "W/\"b9d31d6953a6029ebffde97b78cc014c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true": {
-      "etag": "W/\"41961e6f44cb15015e31d8e00a82726a\""
+      "etag": "W/\"c5bb8a7fdba28b29604d13bdfc3671f4\""
     },
     "https://boards-api.greenhouse.io/v1/boards/goatgroup/jobs?content=true": {
       "etag": "W/\"080a9f784873381b12218af1054a6d1d\""
@@ -1609,13 +1616,13 @@
       "etag": "W/\"97e0f4e556abf9a3e957f544d9005135\""
     },
     "https://boards-api.greenhouse.io/v1/boards/gusto/jobs?content=true": {
-      "etag": "W/\"ef47cb0e0f40d39db13ff62a1ed6a189\""
+      "etag": "W/\"16ea03ed8d09f813e21cc96b0578c276\""
     },
     "https://boards-api.greenhouse.io/v1/boards/haizelabs/jobs?content=true": {
       "etag": "W/\"1719e4e3c43aaafbe08902bdc3776518\""
     },
     "https://boards-api.greenhouse.io/v1/boards/harbingermotors/jobs?content=true": {
-      "etag": "W/\"f4686cfcf6772499697072a29116c75c\""
+      "etag": "W/\"959999028865c6e849ada4b2c277780d\""
     },
     "https://boards-api.greenhouse.io/v1/boards/heygen/jobs?content=true": {
       "etag": "W/\"4814486036ae998d2235a68dc748b8aa\""
@@ -1630,7 +1637,7 @@
       "etag": "W/\"48af394d02589a5f0698189d453e36b0\""
     },
     "https://boards-api.greenhouse.io/v1/boards/honeycomb/jobs?content=true": {
-      "etag": "W/\"f1bb82fc4472e305b6f016928f08d12d\""
+      "etag": "W/\"6155e3391f7a1e58bd8fc961084ead71\""
     },
     "https://boards-api.greenhouse.io/v1/boards/huntress/jobs?content=true": {
       "etag": "W/\"47479bb19de61893b58dff74c2f3163d\""
@@ -1642,13 +1649,13 @@
       "etag": "W/\"114b611d073ff2ca624faf3fbaa58945\""
     },
     "https://boards-api.greenhouse.io/v1/boards/instacart/jobs?content=true": {
-      "etag": "W/\"120b565b9b7bede509a96e5599d06384\""
+      "etag": "W/\"da3db9d7f85dc51639b42d67eef99a62\""
     },
     "https://boards-api.greenhouse.io/v1/boards/intercom/jobs?content=true": {
       "etag": "W/\"2297ed7ab9432de6f0a05c5ce25310d3\""
     },
     "https://boards-api.greenhouse.io/v1/boards/ionq/jobs?content=true": {
-      "etag": "W/\"3eb17e0af681025f067d645d0eb0e34b\""
+      "etag": "W/\"686e4ee85c26730b09ce5f43215cea0a\""
     },
     "https://boards-api.greenhouse.io/v1/boards/isomorphiclabs/jobs?content=true": {
       "etag": "W/\"10c2708fc3c8a25178a2b6fed47bfe5d\""
@@ -1666,7 +1673,7 @@
       "etag": "W/\"0ef53edfeffa0c95aae7c628fa974d41\""
     },
     "https://boards-api.greenhouse.io/v1/boards/klaviyo/jobs?content=true": {
-      "etag": "W/\"52b340951344ccedf1097835fab11da1\""
+      "etag": "W/\"1f7f45c9ce78a416b907ef6d15b046ee\""
     },
     "https://boards-api.greenhouse.io/v1/boards/knock/jobs?content=true": {
       "etag": "W/\"e87f17b4639ef50cb79e4eaf42bd314e\""
@@ -1684,16 +1691,16 @@
       "etag": "W/\"926e7c2d740bb2d7bdf474b47144ffdf\""
     },
     "https://boards-api.greenhouse.io/v1/boards/lightmatter/jobs?content=true": {
-      "etag": "W/\"1f958c8e11f148baf15cc569d6416d20\""
+      "etag": "W/\"5eb2f40efd51f9370e3bc5f5a4743feb\""
     },
     "https://boards-api.greenhouse.io/v1/boards/lithic/jobs?content=true": {
       "etag": "W/\"68e4c3ce01d7fdc6a5cb3a39952924db\""
     },
     "https://boards-api.greenhouse.io/v1/boards/lucidmotors/jobs?content=true": {
-      "etag": "W/\"d7b90707080c58d6b363fe5ed1650fcb\""
+      "etag": "W/\"1c5a686657cdb48f39a72db3eb07238c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/lyft/jobs?content=true": {
-      "etag": "W/\"4360e74fe9602653e99df348e749dd87\""
+      "etag": "W/\"fa5b692e9dc7edd2b5aebb6cf15fefba\""
     },
     "https://boards-api.greenhouse.io/v1/boards/make/jobs?content=true": {
       "etag": "W/\"c840e004b91d1559d78c5a719c874d57\""
@@ -1714,10 +1721,10 @@
       "etag": "W/\"cc0dd071100289d017d32265f9785cb8\""
     },
     "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true": {
-      "etag": "W/\"cda0ba7d9e60fe975bd170f447f95153\""
+      "etag": "W/\"c1942cf38f8f1d85ab781d2eea22784b\""
     },
     "https://boards-api.greenhouse.io/v1/boards/muonspace/jobs?content=true": {
-      "etag": "W/\"af74441ba9bed2432daef16c7a5368fc\""
+      "etag": "W/\"12083c12d7209d72a093e416f4f19fb6\""
     },
     "https://boards-api.greenhouse.io/v1/boards/netcraft/jobs?content=true": {
       "etag": "W/\"50f165e1b895b00cb3383b27f75646fc\""
@@ -1726,34 +1733,34 @@
       "etag": "W/\"ea2ba291b1ad60e77e15b2392327aebb\""
     },
     "https://boards-api.greenhouse.io/v1/boards/newrelic/jobs?content=true": {
-      "etag": "W/\"60e6ac94b75504be823a07dff11d3c88\""
+      "etag": "W/\"3e555a9a688be1291167fef3158c1148\""
     },
     "https://boards-api.greenhouse.io/v1/boards/nice/jobs?content=true": {
-      "etag": "W/\"b5f0b44a3df2272922f0e2ac006ca6e7\""
+      "etag": "W/\"aea60cf2a90c29c768a54ab3a7226786\""
     },
     "https://boards-api.greenhouse.io/v1/boards/nimblerobotics/jobs?content=true": {
-      "etag": "W/\"120eda0735358d360ba0ff31f65e0a1f\""
+      "etag": "W/\"75fa97d7f668cf7084c104e9789e9ec6\""
     },
     "https://boards-api.greenhouse.io/v1/boards/nucleus/jobs?content=true": {
       "etag": "W/\"43447fce13fa99857822b5753881e5a7\""
     },
     "https://boards-api.greenhouse.io/v1/boards/nuro/jobs?content=true": {
-      "etag": "W/\"40f6810ae2d67344501a49ead131e244\""
+      "etag": "W/\"2a02d7e489ced28894b94abf18a3fdb0\""
     },
     "https://boards-api.greenhouse.io/v1/boards/observeai/jobs?content=true": {
       "etag": "W/\"9575dd7645f558cc493d13d9176a938c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/obsidiansecurity/jobs?content=true": {
-      "etag": "W/\"c94ca4f86d6662738a13ddfa0919ed52\""
+      "etag": "W/\"bd09409e4258c4d6e87a31acff2548ad\""
     },
     "https://boards-api.greenhouse.io/v1/boards/octopusdeploy/jobs?content=true": {
-      "etag": "W/\"e346353cb9e0cadc4c0f19b69f1c7fac\""
+      "etag": "W/\"5bf3611e3aa0e628993f84f45be4f7a8\""
     },
     "https://boards-api.greenhouse.io/v1/boards/oklo/jobs?content=true": {
-      "etag": "W/\"7e9c409d2f5d2cc1ae986727d786e71d\""
+      "etag": "W/\"325a12a19087a4bc18bfd20057af4414\""
     },
     "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true": {
-      "etag": "W/\"148cb71e470ed5cfc62f0f0e125a2aab\""
+      "etag": "W/\"c4693627ca5f921f49c299075ea3a65a\""
     },
     "https://boards-api.greenhouse.io/v1/boards/onetrust/jobs?content=true": {
       "etag": "W/\"7af6871f5c7b2ea955221487885f3c2e\""
@@ -1768,10 +1775,10 @@
       "etag": "W/\"f138db388f92bac3154df0b52b543d41\""
     },
     "https://boards-api.greenhouse.io/v1/boards/oscar/jobs?content=true": {
-      "etag": "W/\"8ad621c5bf0686f51ebc115b428e1ed8\""
+      "etag": "W/\"9cfd9cdd0e5cf99ecb1bf31765f539c0\""
     },
     "https://boards-api.greenhouse.io/v1/boards/otterai/jobs?content=true": {
-      "etag": "W/\"68d331d35fefc31771977135f077e864\""
+      "etag": "W/\"2f930b964aa66e6e51d8c4e3a06f3c1a\""
     },
     "https://boards-api.greenhouse.io/v1/boards/pacaso/jobs?content=true": {
       "etag": "W/\"65d2cb9aae6c6b73b8d7c216a8137480\""
@@ -1792,10 +1799,10 @@
       "etag": "W/\"3992e8382ca3b0c05960d910d18dd901\""
     },
     "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs?content=true": {
-      "etag": "W/\"44c49974be0247e984e184dbdc8de3ea\""
+      "etag": "W/\"a786ef244359373bdf9c9514b5244e21\""
     },
     "https://boards-api.greenhouse.io/v1/boards/planetlabs/jobs?content=true": {
-      "etag": "W/\"4029b0377144bb99c546e8efaec8778b\""
+      "etag": "W/\"323df8025dbbe389e5e3e3328e43fe21\""
     },
     "https://boards-api.greenhouse.io/v1/boards/planetscale/jobs?content=true": {
       "etag": "W/\"f5926db89125102472544366eba5f669\""
@@ -1819,31 +1826,31 @@
       "etag": "W/\"b21f0a5b22d1c6d29dabcf87660652f5\""
     },
     "https://boards-api.greenhouse.io/v1/boards/recursionpharmaceuticals/jobs?content=true": {
-      "etag": "W/\"716e7402e3ab3c42b438ab7afbb97094\""
+      "etag": "W/\"594a8be68d5dc5660b408c55025eb77c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true": {
-      "etag": "W/\"3269c311288b6175aca37f3cf5574c3c\""
+      "etag": "W/\"7f2838165c258b82b47e8419e3c3e5ee\""
     },
     "https://boards-api.greenhouse.io/v1/boards/redwoodmaterials/jobs?content=true": {
-      "etag": "W/\"840be54e6fb77ae69de05be29d9165ff\""
+      "etag": "W/\"2bb28a8947e510f25ecb8a103e9de649\""
     },
     "https://boards-api.greenhouse.io/v1/boards/regie/jobs?content=true": {
       "etag": "W/\"c81eb113d8ee010978481bf07e2fe753\""
     },
     "https://boards-api.greenhouse.io/v1/boards/relativity/jobs?content=true": {
-      "etag": "W/\"9647be06ad93c73cf768d50a10f073b0\""
+      "etag": "W/\"cc361a3c120008294f5bffb7b8f7ffd7\""
     },
     "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs?content=true": {
-      "etag": "W/\"6542929b76374351cc63245d64d82bf6\""
+      "etag": "W/\"ab7ce3f30d1d1f36c7e36bfc820d092c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs?content=true": {
-      "etag": "W/\"67305045b8fc3e2c3c78aa8331afe7fc\""
+      "etag": "W/\"b3a2d14c48171480c8792fd5fbbee73e\""
     },
     "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true": {
-      "etag": "W/\"7852c387163a8e6865b33cae664c7ce9\""
+      "etag": "W/\"7200e82dd2a97ffb1a6d1eb7563893f4\""
     },
     "https://boards-api.greenhouse.io/v1/boards/rocketlab/jobs?content=true": {
-      "etag": "W/\"57a4b851550bf765b37dd939be50a2fb\""
+      "etag": "W/\"0f044e4e949fa6480270f57d4579778c\""
     },
     "https://boards-api.greenhouse.io/v1/boards/rondoenergy/jobs?content=true": {
       "etag": "W/\"7927de1df3f4544b2abd247b1de434c7\""
@@ -1864,10 +1871,10 @@
       "etag": "W/\"cac434fe744cf16ab6ba72ba783acb66\""
     },
     "https://boards-api.greenhouse.io/v1/boards/samsara/jobs?content=true": {
-      "etag": "W/\"8cd642390e1d426ed946c446604edf7b\""
+      "etag": "W/\"77b7694d5ad7bea147df14c99b12157a\""
     },
     "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs?content=true": {
-      "etag": "W/\"c5a3f9a6c75ea3c0ef4f919582d6f67f\""
+      "etag": "W/\"59789d954e2d032fb6721f345d7554a4\""
     },
     "https://boards-api.greenhouse.io/v1/boards/securityscorecard/jobs?content=true": {
       "etag": "W/\"06d38a9c2f8efb78dcf203e5401bc1c2\""
@@ -1876,7 +1883,7 @@
       "etag": "W/\"446d282461012bf7ee0ebe1ec59e1bc6\""
     },
     "https://boards-api.greenhouse.io/v1/boards/sigmacomputing/jobs?content=true": {
-      "etag": "W/\"9cf18597e404136e1630f252dcd1706e\""
+      "etag": "W/\"3876f6697413adcb593c96f44109de54\""
     },
     "https://boards-api.greenhouse.io/v1/boards/silananotechnologies/jobs?content=true": {
       "etag": "W/\"5950d7508a63418d0e8f68dcdea900e2\""
@@ -1888,7 +1895,7 @@
       "etag": "W/\"8380670b54863277dfd02c021b4b1bb8\""
     },
     "https://boards-api.greenhouse.io/v1/boards/snorkelai/jobs?content=true": {
-      "etag": "W/\"55a7292128dda3ca4e764be6fb082638\""
+      "etag": "W/\"d195d7ecc0423f75b773358026dcc815\""
     },
     "https://boards-api.greenhouse.io/v1/boards/socket/jobs?content=true": {
       "etag": "W/\"d772ca9c19213f73945c8ceb0cbfe396\""
@@ -1897,7 +1904,7 @@
       "etag": "W/\"dd0c3cfd346f5b44e710bb3384e00463\""
     },
     "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true": {
-      "etag": "W/\"62797456f0c03dad4515839711eeb76e\""
+      "etag": "W/\"8eeecc74e46d0f55ad0ae29532f040be\""
     },
     "https://boards-api.greenhouse.io/v1/boards/speechmatics/jobs?content=true": {
       "etag": "W/\"d6d1145a0e9a900a58b361b988eab3ff\""
@@ -1912,7 +1919,7 @@
       "etag": "W/\"a7c9bdaa2d8078d49f51c9a99364564e\""
     },
     "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true": {
-      "etag": "W/\"29f8d473ca28ffeb3f742877914aea7a\""
+      "etag": "W/\"ba5bf04ba1f4366d168d4b0487976d66\""
     },
     "https://boards-api.greenhouse.io/v1/boards/suki/jobs?content=true": {
       "etag": "W/\"7c4481dd47195bbd9e61f41e55bbc675\""
@@ -1933,19 +1940,19 @@
       "etag": "W/\"d30dfb867d306adcb94b6ecf711b5777\""
     },
     "https://boards-api.greenhouse.io/v1/boards/togetherai/jobs?content=true": {
-      "etag": "W/\"668814fb2cf5104deae54707353ed391\""
+      "etag": "W/\"c1a40d17e4d6e5cd3fc8d1d2d154af0a\""
     },
     "https://boards-api.greenhouse.io/v1/boards/treasuryprime/jobs?content=true": {
       "etag": "W/\"335adeebcc89f4e8a5079b72601f2bb2\""
     },
     "https://boards-api.greenhouse.io/v1/boards/truveta/jobs?content=true": {
-      "etag": "W/\"c3c233b3cccf562542f105fcb2a374a6\""
+      "etag": "W/\"b88af56f764da239bc4281340e935983\""
     },
     "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true": {
-      "etag": "W/\"d9436220dfdf05562026b8e2f28132b3\""
+      "etag": "W/\"0be5366bcc217ab4582ffac857f02057\""
     },
     "https://boards-api.greenhouse.io/v1/boards/twitch/jobs?content=true": {
-      "etag": "W/\"de406d3a95b9c9646cbff6fb992c2b48\""
+      "etag": "W/\"6f5e46b4a05354a0d936dac4eba09b68\""
     },
     "https://boards-api.greenhouse.io/v1/boards/udio/jobs?content=true": {
       "etag": "W/\"9fa107f24ce54b35f0d6c39466508df5\""
@@ -1954,22 +1961,22 @@
       "etag": "W/\"e056b143eb7f77064d8e2f2390ab00c6\""
     },
     "https://boards-api.greenhouse.io/v1/boards/vast/jobs?content=true": {
-      "etag": "W/\"9ad2fc236a8fb3bf68555d611bbe0daf\""
+      "etag": "W/\"d930bf292ccc6d79eaf3ce2eaafeffd7\""
     },
     "https://boards-api.greenhouse.io/v1/boards/vercel/jobs?content=true": {
-      "etag": "W/\"da45128181a88cfb9295b03a56c041d7\""
+      "etag": "W/\"b5309f76e9a272cb161cc40989c57ef4\""
     },
     "https://boards-api.greenhouse.io/v1/boards/via/jobs?content=true": {
-      "etag": "W/\"5fa17320911c41c53d68ddb3971254dd\""
+      "etag": "W/\"7571966775f828e979843f5a288c6e7e\""
     },
     "https://boards-api.greenhouse.io/v1/boards/vonage/jobs?content=true": {
-      "etag": "W/\"ae24fa251cddc935a8b8b1c06c2da6ba\""
+      "etag": "W/\"dd7ac028bd227964c0de5fcf30b65d4d\""
     },
     "https://boards-api.greenhouse.io/v1/boards/watershed/jobs?content=true": {
       "etag": "W/\"226dc835a9751ec90e6d65739f8506bc\""
     },
     "https://boards-api.greenhouse.io/v1/boards/waymo/jobs?content=true": {
-      "etag": "W/\"93e637f0ef288b51bf7374cd7adc9187\""
+      "etag": "W/\"0fc52889d1cda97cc8d8f9e9210512b7\""
     },
     "https://boards-api.greenhouse.io/v1/boards/wayve/jobs?content=true": {
       "etag": "W/\"31ffa6a47ddbc297ea74f0f3136792ed\""
@@ -1978,7 +1985,7 @@
       "etag": "W/\"09aefc0c2d96e9c065aab057f04eaa35\""
     },
     "https://boards-api.greenhouse.io/v1/boards/wing/jobs?content=true": {
-      "etag": "W/\"879cb320264914757e8eb17cea711d1b\""
+      "etag": "W/\"3f571080908bd0c61d44790ac8aa3881\""
     },
     "https://boards-api.greenhouse.io/v1/boards/workato/jobs?content=true": {
       "etag": "W/\"beee9b8115613e79bc790892ba837fef\""
@@ -1990,34 +1997,34 @@
       "etag": "W/\"903d2960be3130824474d958fb9f85c5\""
     },
     "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs?content=true": {
-      "etag": "W/\"7708ab0a8e12d6685d15fb15c331d576\""
+      "etag": "W/\"0265ab299dce6ff4f6ea8540f9a8ab4e\""
     },
     "https://boards-api.greenhouse.io/v1/boards/zscaler/jobs?content=true": {
-      "etag": "W/\"8ec10206de411206e163737bf309ff1e\""
+      "etag": "W/\"724b63ce34b12c0fffab558e1b40bbf2\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=cybersecurity&country=USA&sort=recent&result_limit=100&offset=0": {
-      "etag": "W/\"0afbb188920b462662f15a089fb14a17\""
+      "etag": "W/\"c24384b8052c4058e2f81239ed98c948\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=cybersecurity+intern&country=USA&result_limit=100&offset=0&sort=recent": {
       "etag": "W/\"44964101bc8582e73e5f0143ca4d5b66\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=graduate&country=USA&sort=recent&result_limit=100&offset=0": {
-      "etag": "W/\"e88acbbdee7cda918849c2b5113ced30\""
+      "etag": "W/\"e5557081973f262ef7b9ce3eb5a0b76e\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=intern&country=USA&sort=recent&result_limit=100&offset=0": {
-      "etag": "W/\"14738948178c189a6313f630fd9d968a\""
+      "etag": "W/\"b3229bd36956299e114a85974181b8e0\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=intern&country=USA&sort=recent&result_limit=100&offset=100": {
-      "etag": "W/\"7736cb5e07e063e4ccfb3211b7aac584\""
+      "etag": "W/\"86d868b28822b575c17079633182b39b\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=internship&country=USA&sort=recent&result_limit=100&offset=0": {
-      "etag": "W/\"59f1c759263ac36c8ba41722dea018b0\""
+      "etag": "W/\"8d0a3281fad80c79c0bca39ddade810f\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=internship&country=USA&sort=recent&result_limit=100&offset=100": {
-      "etag": "W/\"7cadfbfb1cf3ff9407d584cf83b09911\""
+      "etag": "W/\"b570187ad15194eda90f6311481f49ff\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=internship&country=USA&sort=recent&result_limit=100&offset=200": {
-      "etag": "W/\"e9070e8f739931e795f0ca2d344cee3f\""
+      "etag": "W/\"6158d1c160132c4bb1460dc0b74480f9\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=machine+learning+intern&country=USA&result_limit=100&offset=0&sort=recent": {
       "etag": "W/\"d96fec5595f3baff723e669373d047e0\""
@@ -2026,13 +2033,13 @@
       "etag": "W/\"dddddb08808f20872664444017c4839a\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=security&country=USA&sort=recent&result_limit=100&offset=0": {
-      "etag": "W/\"291fc35c8b7d196915a4a3106a2cc393\""
+      "etag": "W/\"f86ea6f8c6b0951c8c4c2d803826771e\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=security&country=USA&sort=recent&result_limit=100&offset=100": {
-      "etag": "W/\"f4eebd4d568fcebbd1de559db8127a84\""
+      "etag": "W/\"8a0ac6f617bad44fd07565fa47aa871c\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=security&country=USA&sort=recent&result_limit=100&offset=200": {
-      "etag": "W/\"42ae772fea475001943677c7fabb7f93\""
+      "etag": "W/\"e4c0feba41f48075d933e0e4641aae79\""
     },
     "https://www.amazon.jobs/en/search.json?base_query=security+engineer+intern&country=USA&result_limit=100&offset=0&sort=recent": {
       "etag": "W/\"65df759963a7d2ba7cdaffed8c045dbb\""
@@ -2045,7 +2052,7 @@
     "0008bb20eaaf6d68": {
       "company": "Waymo",
       "first_seen": "2026-12-01T02:13:53+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
@@ -2054,7 +2061,7 @@
     "014dc0ef40addf02": {
       "company": "SambaNova Systems",
       "first_seen": "2026-11-03T21:03:21+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-03",
       "posted_source": "first_seen",
       "title": "Machine Learning Engineer - New Grad",
@@ -2063,25 +2070,16 @@
     "0154ce5ce3181b14": {
       "company": "Prophet Security",
       "first_seen": "2026-09-08T21:54:19+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-25",
       "posted_source": "source",
       "title": "Software Engineer, Backend Intern",
       "url": "https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612/application"
     },
-    "01c6e1a7cbe306da": {
-      "company": "Waymo",
-      "first_seen": "2026-09-22T22:13:27+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
-      "posted_at": "2026-09-22",
-      "posted_source": "first_seen",
-      "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735"
-    },
     "037af4379e72564c": {
       "company": "Lucid Motors",
       "first_seen": "2026-12-08T20:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-08",
       "posted_source": "first_seen",
       "title": "Intern, IT AI Engineering, Summer 2027",
@@ -2090,7 +2088,7 @@
     "050300d4196a41dd": {
       "company": "Sigma Computing",
       "first_seen": "2026-10-07T01:36:06+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-07",
       "posted_source": "first_seen",
       "title": "AI/ML PhD Intern (Summer 2027)",
@@ -2099,7 +2097,7 @@
     "0e36d3e60b868fad": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - Gen AI & Large Language Models - United States, PhD Student Science Recruiting",
@@ -2108,7 +2106,7 @@
     "0ec308567c35d2b9": {
       "company": "Snorkel AI",
       "first_seen": "2026-12-01T02:13:53+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "Research Internship \u2014 Human AI Systems",
@@ -2117,7 +2115,7 @@
     "0f2a064a7f2ba0e4": {
       "company": "Applied Intuition",
       "first_seen": "2026-10-01T19:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-02",
       "posted_source": "source",
       "title": "Cybersecurity Software Engineer - New Grad (2027)",
@@ -2126,7 +2124,7 @@
     "0fadc4a31d664d1f": {
       "company": "Coinbase",
       "first_seen": "2026-09-09T00:18:34+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-09",
       "posted_source": "first_seen",
       "title": "People Analytics Intern",
@@ -2135,7 +2133,7 @@
     "10a931ade8c156c3": {
       "company": "Sierra",
       "first_seen": "2026-10-31T05:47:51+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-31",
       "posted_source": "source",
       "title": "Research Intern",
@@ -2144,7 +2142,7 @@
     "10bd65866d795eb6": {
       "company": "Robinhood",
       "first_seen": "2026-12-01T19:24:30+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "Crypto Compliance Intern (Summer 2027)",
@@ -2153,7 +2151,7 @@
     "1162901971711ea2": {
       "company": "Waymo",
       "first_seen": "2026-10-10T00:55:56+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-10",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, World Modeling Evaluation",
@@ -2162,7 +2160,7 @@
     "12053be7bdf7be97": {
       "company": "Labelbox",
       "first_seen": "2026-12-03T18:14:55+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-03",
       "posted_source": "first_seen",
       "title": "Cyber Security Intern (contract)",
@@ -2171,7 +2169,7 @@
     "156ed95c80d90eb7": {
       "company": "Sierra AI",
       "first_seen": "2026-09-09T21:45:08+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-31",
       "posted_source": "source",
       "title": "Software Engineer Intern, Agent (Summer 2027)",
@@ -2180,7 +2178,7 @@
     "17ec6b9b1f0f3456": {
       "company": "Ginkgo Bioworks",
       "first_seen": "2026-08-11T15:59:05+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-11",
       "posted_source": "first_seen",
       "title": "Software Intern, Autonomous Lab",
@@ -2189,7 +2187,7 @@
     "19547681aec34213": {
       "company": "Waymo",
       "first_seen": "2026-10-22T23:26:12+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-22",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
@@ -2198,7 +2196,7 @@
     "1b6b6185b296abf2": {
       "company": "Lyft",
       "first_seen": "2026-09-17T21:31:43+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-17",
       "posted_source": "first_seen",
       "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
@@ -2207,7 +2205,7 @@
     "1b8a3c43a8d4ec74": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Summer Applied Science Internship - Information & Knowledge Management (Machine Learning)- United States, PhD Student Science Recruiting",
@@ -2216,7 +2214,7 @@
     "1ba0fb8881cbd917": {
       "company": "Waymo",
       "first_seen": "2026-12-11T03:34:31+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-11",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
@@ -2225,7 +2223,7 @@
     "1c0cc6824b157eac": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - Computer Vision - United States, PhD Student Science Recruiting",
@@ -2234,7 +2232,7 @@
     "1d338d6ab4245b3d": {
       "company": "Roblox",
       "first_seen": "2026-11-17T04:32:08+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-17",
       "posted_source": "first_seen",
       "title": "[2027] Data Scientist - PhD Early Career - Safety",
@@ -2243,7 +2241,7 @@
     "1dc1137297587b30": {
       "company": "Zoox",
       "first_seen": "2026-11-06T02:30:28+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-02",
       "posted_source": "source",
       "title": "Information Technology & Applications Intern [Summer 2027]",
@@ -2252,7 +2250,7 @@
     "1dc20de795577d21": {
       "company": "Coinbase",
       "first_seen": "2026-09-09T00:18:34+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-09",
       "posted_source": "first_seen",
       "title": "Machine Learning Engineer Intern",
@@ -2261,7 +2259,7 @@
     "1e72e86db6f360c6": {
       "company": "Snorkel AI",
       "first_seen": "2026-12-02T16:12:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-02",
       "posted_source": "first_seen",
       "title": "Research Internship \u2014 RL",
@@ -2270,7 +2268,7 @@
     "1feb90f7eb001748": {
       "company": "Coinbase",
       "first_seen": "2026-09-09T00:18:34+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-09",
       "posted_source": "first_seen",
       "title": "Payment Risk Intern",
@@ -2279,7 +2277,7 @@
     "20e27680298d389e": {
       "company": "Robinhood",
       "first_seen": "2026-12-01T19:24:30+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "Enterprise Risk Management Intern (Summer 2027)",
@@ -2288,7 +2286,7 @@
     "22217bfa13f4a084": {
       "company": "Waymo",
       "first_seen": "2026-10-24T01:38:53+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-24",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
@@ -2297,7 +2295,7 @@
     "243271b349709de4": {
       "company": "Waymo",
       "first_seen": "2026-11-25T23:40:52+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-25",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
@@ -2306,7 +2304,7 @@
     "25ce70ed35417778": {
       "company": "Skydio",
       "first_seen": "2026-10-26T01:14:50+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-25",
       "posted_source": "source",
       "title": "PhD Autonomy Engineer Intern, 2027",
@@ -2315,7 +2313,7 @@
     "26389e1f01104531": {
       "company": "Notion",
       "first_seen": "2026-08-11T16:13:13+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-07-06",
       "posted_source": "source",
       "title": "Software Engineer, Early Career (AI)",
@@ -2324,7 +2322,7 @@
     "2675e2f3ab51ce0f": {
       "company": "Coinbase",
       "first_seen": "2026-11-25T23:40:52+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-25",
       "posted_source": "first_seen",
       "title": "Security Engineer Intern",
@@ -2333,7 +2331,7 @@
     "26aaa53e1ad20d2d": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-10-22T20:10:44+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Frontier AI & Robotics Internship (Undergraduate) - United States, Frontier AI & Robotics, Frontier AI & Robotics",
@@ -2342,7 +2340,7 @@
     "2b3a09ade2acf7dd": {
       "company": "Sierra Space",
       "first_seen": "2026-09-09T21:45:08+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-31",
       "posted_source": "source",
       "title": "Software Engineer Intern, Agent (Summer 2027)",
@@ -2351,7 +2349,7 @@
     "2dea28b685a69557": {
       "company": "SambaNova Systems",
       "first_seen": "2026-11-25T23:40:52+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-25",
       "posted_source": "first_seen",
       "title": "Machine Learning Engineer Intern",
@@ -2360,7 +2358,7 @@
     "2ebcb35c0a2c9900": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-12-16T21:48:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-16",
       "posted_source": "source",
       "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
@@ -2369,7 +2367,7 @@
     "3073efbc2658fdda": {
       "company": "Waymo",
       "first_seen": "2026-10-19T21:07:10+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-19",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, Behavior Post-training",
@@ -2378,7 +2376,7 @@
     "3137a91294fd9f03": {
       "company": "Waymo",
       "first_seen": "2026-10-13T21:18:57+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-13",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
@@ -2387,7 +2385,7 @@
     "3380732d46e2319d": {
       "company": "Skydio",
       "first_seen": "2026-12-01T19:24:30+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "source",
       "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
@@ -2396,7 +2394,7 @@
     "35ab57128e575d2d": {
       "company": "Lucid Motors",
       "first_seen": "2026-12-08T20:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-08",
       "posted_source": "first_seen",
       "title": "Intern, AI Strategy and Value Realization, Summer 2027",
@@ -2405,7 +2403,7 @@
     "38acd6d5d0613687": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-10-30T19:27:32+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-30",
       "posted_source": "source",
       "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
@@ -2414,7 +2412,7 @@
     "3a4764c9b540fd4e": {
       "company": "SambaNova Systems",
       "first_seen": "2026-10-27T22:59:49+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-27",
       "posted_source": "first_seen",
       "title": "Compiler Engineer - New Grad",
@@ -2423,7 +2421,7 @@
     "3b55603237c50f75": {
       "company": "Amazon.com Services LLC - A57",
       "first_seen": "2026-11-13T01:08:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-22",
       "posted_source": "source",
       "title": "Security Engineer Internship \u2013 2027 (US)",
@@ -2432,25 +2430,16 @@
     "4157ca79250238c7": {
       "company": "Palantir",
       "first_seen": "2026-11-05T22:02:59+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-05",
       "posted_source": "source",
       "title": "Software Engineer, Internship - Sovereign AI Systems",
       "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312"
     },
-    "4348b4a76765e30a": {
-      "company": "Scale AI",
-      "first_seen": "2026-09-04T16:25:17+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
-      "posted_at": "2026-09-04",
-      "posted_source": "first_seen",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
-    },
     "434b1e8eb3069261": {
       "company": "Waymo",
       "first_seen": "2026-12-08T20:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-08",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
@@ -2459,7 +2448,7 @@
     "450a6db6f2cdf699": {
       "company": "Skydio",
       "first_seen": "2026-10-26T01:14:50+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-25",
       "posted_source": "source",
       "title": "Autonomy Engineer Intern, 2027",
@@ -2468,7 +2457,7 @@
     "4d4cfd651ed7374b": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning) - United States, PhD Student Science Recruiting",
@@ -2477,7 +2466,7 @@
     "5107acd6679838f8": {
       "company": "Databricks",
       "first_seen": "2026-09-21T23:20:32+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-21",
       "posted_source": "first_seen",
       "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
@@ -2486,7 +2475,7 @@
     "52790bd188c4a2e4": {
       "company": "Databricks",
       "first_seen": "2026-10-22T20:10:44+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-22",
       "posted_source": "first_seen",
       "title": "Data Science Intern (2027 Start)",
@@ -2495,7 +2484,7 @@
     "52da67985eea48af": {
       "company": "Lightmatter",
       "first_seen": "2026-11-12T03:03:47+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-12",
       "posted_source": "first_seen",
       "title": "Packaging Thermal and Mechanical Analysis Internship - Summer 2027",
@@ -2504,7 +2493,7 @@
     "5438e2c64b87f0a7": {
       "company": "Waymo",
       "first_seen": "2026-12-07T22:57:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-07",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
@@ -2513,7 +2502,7 @@
     "57debc980a234702": {
       "company": "Sierra Space",
       "first_seen": "2026-10-31T05:47:51+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-31",
       "posted_source": "source",
       "title": "Research Intern",
@@ -2522,7 +2511,7 @@
     "5b276e7e875e5355": {
       "company": "Waymo",
       "first_seen": "2026-11-11T22:02:59+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-11",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
@@ -2531,7 +2520,7 @@
     "5df786372f105393": {
       "company": "Cerebras Systems",
       "first_seen": "2026-08-25T09:54:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-01-07",
       "posted_source": "source",
       "title": "CoDesign & NextGen - New College Grad",
@@ -2540,7 +2529,7 @@
     "60f09fe1b378d38b": {
       "company": "Lyft",
       "first_seen": "2026-10-06T21:41:13+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-06",
       "posted_source": "first_seen",
       "title": "Applied Scientist Intern, PhD (Summer 2027)",
@@ -2549,7 +2538,7 @@
     "638e9f7c001e335d": {
       "company": "Sezzle",
       "first_seen": "2026-11-13T22:41:28+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-13",
       "posted_source": "first_seen",
       "title": "Product Data Intern",
@@ -2558,7 +2547,7 @@
     "64cde1a9c092f93f": {
       "company": "Snorkel AI",
       "first_seen": "2026-12-01T19:24:30+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "Research Internship \u2014  Frontier Benchmarks & Environments",
@@ -2567,7 +2556,7 @@
     "68c6dfd840e55424": {
       "company": "Zoox",
       "first_seen": "2026-11-24T21:15:59+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-07",
       "posted_source": "source",
       "title": "AI Engineering Intern, Operational Safety [Summer 2027]",
@@ -2576,7 +2565,7 @@
     "6910b2c5000422a3": {
       "company": "Datadog",
       "first_seen": "2026-09-15T18:15:24+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-15",
       "posted_source": "first_seen",
       "title": "Research Science Intern (PhD)",
@@ -2585,7 +2574,7 @@
     "69d70a5b5eb4824b": {
       "company": "Lightmatter",
       "first_seen": "2026-11-19T21:40:07+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-19",
       "posted_source": "first_seen",
       "title": "IT and Security Intern \u2013 Summer 2027",
@@ -2594,7 +2583,7 @@
     "6cdab029a2afb169": {
       "company": "Skydio",
       "first_seen": "2026-10-26T01:14:50+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-25",
       "posted_source": "source",
       "title": "PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027",
@@ -2603,7 +2592,7 @@
     "6d959852fd8221a5": {
       "company": "Pinterest",
       "first_seen": "2026-10-01T19:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-01",
       "posted_source": "first_seen",
       "title": "Master's Machine Learning Internship 2027 (USA)",
@@ -2612,7 +2601,7 @@
     "6e20c6fab7d06977": {
       "company": "Ramp",
       "first_seen": "2026-09-30T19:24:48+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-15",
       "posted_source": "source",
       "title": "Applied Scientist Intern",
@@ -2621,7 +2610,7 @@
     "6ed05bde86b4a0ef": {
       "company": "Zoox",
       "first_seen": "2026-11-13T01:08:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-12",
       "posted_source": "source",
       "title": "Data Scientist Intern [Summer 2027]",
@@ -2630,7 +2619,7 @@
     "70028dfc2e0350a4": {
       "company": "Snowflake",
       "first_seen": "2026-09-03T22:37:59+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-03",
       "posted_source": "source",
       "title": "AI Research Scientist, New Grad \u2013 Agents & Reinforcement Learning",
@@ -2639,7 +2628,7 @@
     "707c0ed31fd4c03d": {
       "company": "Waymo",
       "first_seen": "2026-12-17T21:17:28+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-17",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research Scientist",
@@ -2648,7 +2637,7 @@
     "7208ee3afe38b5a3": {
       "company": "Waymo",
       "first_seen": "2026-11-10T23:26:52+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-10",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
@@ -2657,7 +2646,7 @@
     "72c1574a64133827": {
       "company": "SingleStore",
       "first_seen": "2026-08-11T15:59:05+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-11",
       "posted_source": "first_seen",
       "title": "Engineering Talent Community",
@@ -2666,7 +2655,7 @@
     "7355fa3462ce4b20": {
       "company": "Robinhood",
       "first_seen": "2026-12-01T19:24:30+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "Corporate Systems Intern (Summer 2027)",
@@ -2675,7 +2664,7 @@
     "75688ffd4294fd74": {
       "company": "Waymo",
       "first_seen": "2026-10-19T21:07:10+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-19",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning",
@@ -2684,7 +2673,7 @@
     "7843a8feca759279": {
       "company": "Roblox",
       "first_seen": "2026-10-08T16:33:06+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-08",
       "posted_source": "first_seen",
       "title": "[2027] Data Scientist - PhD Intern",
@@ -2693,7 +2682,7 @@
     "796e6ea3e9d03976": {
       "company": "Haize Labs",
       "first_seen": "2026-09-16T20:11:27+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-16",
       "posted_source": "first_seen",
       "title": "Research Intern",
@@ -2702,7 +2691,7 @@
     "7ee6264b22cfee62": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-08-11T15:59:05+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-04-16",
       "posted_source": "source",
       "title": "2026 Fall Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting",
@@ -2711,7 +2700,7 @@
     "80fd854f4d0231ee": {
       "company": "Lucid Motors",
       "first_seen": "2026-12-08T20:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-08",
       "posted_source": "first_seen",
       "title": "Intern, AI Strategy and Governance, Summer 2027",
@@ -2720,7 +2709,7 @@
     "849c2a7643e502a2": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - United States - Master's Student Science Recruiting",
@@ -2729,7 +2718,7 @@
     "8606d6dd04ff042c": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) - United States, PhD Student Science Recruiting",
@@ -2738,7 +2727,7 @@
     "86444eba75b5f0c3": {
       "company": "Sierra",
       "first_seen": "2026-09-09T21:45:08+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-31",
       "posted_source": "source",
       "title": "Software Engineer Intern, Agent (Summer 2027)",
@@ -2747,7 +2736,7 @@
     "87befeb4a92f44a1": {
       "company": "Waymo",
       "first_seen": "2026-09-30T19:24:48+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
@@ -2756,7 +2745,7 @@
     "8962ae4f45ede155": {
       "company": "SambaNova Systems",
       "first_seen": "2026-10-27T22:59:49+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-27",
       "posted_source": "first_seen",
       "title": "ML Infrastructure Engineer - New Grad",
@@ -2765,7 +2754,7 @@
     "89dd82db2c4f214d": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-18T00:23:22+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-17",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting, Automated Reasoning",
@@ -2774,7 +2763,7 @@
     "8a09f98a2959055f": {
       "company": "Databricks",
       "first_seen": "2026-11-20T12:58:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-20",
       "posted_source": "first_seen",
       "title": "PhD GenAI Research Scientist Intern",
@@ -2783,7 +2772,7 @@
     "8af812f20d4bfcfd": {
       "company": "Pinterest",
       "first_seen": "2026-10-01T19:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-01",
       "posted_source": "first_seen",
       "title": "PhD Machine Learning Internship 2027 (USA)",
@@ -2792,7 +2781,7 @@
     "8c1bd6136d5a3729": {
       "company": "Waymo",
       "first_seen": "2026-12-09T21:08:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-09",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
@@ -2801,7 +2790,7 @@
     "8d419121c96ddfc9": {
       "company": "Waymo",
       "first_seen": "2026-10-15T19:12:27+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-15",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Semantics",
@@ -2810,7 +2799,7 @@
     "8df181b8578a8ca6": {
       "company": "SambaNova Systems",
       "first_seen": "2026-11-25T23:40:52+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-25",
       "posted_source": "first_seen",
       "title": "AI Performance Engineer Intern",
@@ -2819,7 +2808,7 @@
     "943eb7b389af1f54": {
       "company": "Roblox",
       "first_seen": "2026-12-16T01:18:10+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-16",
       "posted_source": "first_seen",
       "title": "[2027] Machine Learning Engineer, Early Career",
@@ -2828,7 +2817,7 @@
     "94cec05e9a08dc1e": {
       "company": "Truveta",
       "first_seen": "2026-12-11T20:59:05+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-11",
       "posted_source": "first_seen",
       "title": "ML PhD Intern - LLMs & Generative AI",
@@ -2837,7 +2826,7 @@
     "950291fef7507eec": {
       "company": "Replit",
       "first_seen": "2026-09-05T01:00:30+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-05",
       "posted_source": "source",
       "title": "Cohort 0",
@@ -2846,7 +2835,7 @@
     "960c2b473ca347c0": {
       "company": "Roblox",
       "first_seen": "2026-12-11T03:34:31+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-11",
       "posted_source": "first_seen",
       "title": "[2027] Data Scientist - PhD Early Career - Economy",
@@ -2855,7 +2844,7 @@
     "98959bb1e6f470ed": {
       "company": "Waymo",
       "first_seen": "2026-10-10T00:55:56+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-10",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, Post Training",
@@ -2864,7 +2853,7 @@
     "9a2d9285fed14ce5": {
       "company": "Coinbase",
       "first_seen": "2026-09-09T00:18:34+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-09",
       "posted_source": "first_seen",
       "title": "Software Engineer Intern",
@@ -2873,7 +2862,7 @@
     "9e89b30288b82272": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-12-09T05:52:12+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-08",
       "posted_source": "source",
       "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test, Vehicle Design & Test, Prime Air-Dev",
@@ -2882,7 +2871,7 @@
     "9f71fca3e6d2aeea": {
       "company": "SambaNova Systems",
       "first_seen": "2026-10-20T23:56:41+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-20",
       "posted_source": "first_seen",
       "title": "AI Performance Engineer - New Grad",
@@ -2891,7 +2880,7 @@
     "a01dfbcdf3bf1963": {
       "company": "Roblox",
       "first_seen": "2026-10-08T16:33:06+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-08",
       "posted_source": "first_seen",
       "title": "[2027] Applied Scientist - PhD Intern",
@@ -2900,7 +2889,7 @@
     "a2b76793390dc82d": {
       "company": "Waymo",
       "first_seen": "2026-09-25T22:25:08+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-25",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
@@ -2909,7 +2898,7 @@
     "a61755eb200d675c": {
       "company": "Pinterest",
       "first_seen": "2026-10-01T19:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-01",
       "posted_source": "first_seen",
       "title": "Master's Data Science Internship 2027 (USA)",
@@ -2918,7 +2907,7 @@
     "a75476b05118297d": {
       "company": "Waymo",
       "first_seen": "2026-10-02T23:01:06+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-02",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, World Action Model",
@@ -2927,7 +2916,7 @@
     "a8e44bcb1e2c53d2": {
       "company": "Waymo",
       "first_seen": "2026-11-06T23:13:26+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-06",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
@@ -2936,7 +2925,7 @@
     "a9c7e2637ced9c8a": {
       "company": "Lyft",
       "first_seen": "2026-09-17T21:31:43+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-17",
       "posted_source": "first_seen",
       "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
@@ -2945,25 +2934,16 @@
     "aaf2688ce438c4d9": {
       "company": "Waymo",
       "first_seen": "2026-10-08T22:07:43+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-08",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154"
     },
-    "b10a9791df7d9baf": {
-      "company": "Scale AI",
-      "first_seen": "2026-09-23T20:26:35+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
-      "posted_at": "2026-09-23",
-      "posted_source": "first_seen",
-      "title": "Software Engineer, Public Sector - New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005"
-    },
     "b11a17d9e47ade84": {
       "company": "Coinbase",
       "first_seen": "2026-09-09T00:18:34+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-09",
       "posted_source": "first_seen",
       "title": "Analytics Engineer Intern",
@@ -2972,7 +2952,7 @@
     "b3a34b68d6f35995": {
       "company": "Pinterest",
       "first_seen": "2026-12-07T22:57:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-07",
       "posted_source": "first_seen",
       "title": "Software Engineer Intern, AI Enablement (USA)",
@@ -2981,7 +2961,7 @@
     "b400761e6e535654": {
       "company": "Waymo",
       "first_seen": "2026-10-01T19:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-01",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
@@ -2990,7 +2970,7 @@
     "b78840d8492cb277": {
       "company": "Annapurna Labs (U.S.) Inc. - D63",
       "first_seen": "2026-08-28T05:27:25+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-27",
       "posted_source": "source",
       "title": "Software Development Engineer Intern, Annapurna Labs - 2027",
@@ -2999,7 +2979,7 @@
     "b85a9fc213638c68": {
       "company": "Amazon Web Services, Inc.",
       "first_seen": "2026-10-22T20:10:44+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-21",
       "posted_source": "source",
       "title": "Associate Delivery Consultant Intern, AWS Professional Services",
@@ -3008,7 +2988,7 @@
     "bbab4323cfca1380": {
       "company": "SambaNova Systems",
       "first_seen": "2026-11-25T23:40:52+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-25",
       "posted_source": "first_seen",
       "title": "ML Infrastructure Engineer Intern",
@@ -3017,7 +2997,7 @@
     "be3dd187ef720f9e": {
       "company": "Waymo",
       "first_seen": "2026-10-07T08:44:12+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-07",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models",
@@ -3026,7 +3006,7 @@
     "be953f4817e96862": {
       "company": "Ginkgo Bioworks",
       "first_seen": "2026-08-11T15:59:05+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-08-11",
       "posted_source": "first_seen",
       "title": "Software Graduate Intern, Autonomous Lab",
@@ -3035,7 +3015,7 @@
     "bf17eb3c72aadf1a": {
       "company": "Skydio",
       "first_seen": "2026-10-26T01:14:50+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-03",
       "posted_source": "source",
       "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027",
@@ -3044,7 +3024,7 @@
     "c1cf2ff18efcc5c0": {
       "company": "Modal Labs",
       "first_seen": "2026-08-11T16:13:13+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-07-28",
       "posted_source": "source",
       "title": "ML Research Intern",
@@ -3053,7 +3033,7 @@
     "c755858867ad7dc4": {
       "company": "Cerebras Systems",
       "first_seen": "2026-08-25T09:03:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-07-23",
       "posted_source": "source",
       "title": "Kernel Engineer - New Grad",
@@ -3062,7 +3042,7 @@
     "c779166d340eea72": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Research Science Internship - United States, PhD Student Science Recruiting",
@@ -3071,7 +3051,7 @@
     "c88586a5c213d632": {
       "company": "Zoox",
       "first_seen": "2026-11-07T02:52:19+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-06",
       "posted_source": "source",
       "title": "Data Science Intern [Summer 2027]",
@@ -3080,7 +3060,7 @@
     "c89dc6c81b643045": {
       "company": "Snowflake",
       "first_seen": "2026-11-25T04:18:04+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-24",
       "posted_source": "source",
       "title": "Product Management Intern (Summer 2027)",
@@ -3089,7 +3069,7 @@
     "c8bd7acd521b8b4e": {
       "company": "Palantir",
       "first_seen": "2026-08-27T20:34:42+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2022-08-03",
       "posted_source": "source",
       "title": "Information Security Engineer, Internship",
@@ -3098,7 +3078,7 @@
     "c916a52e31f67850": {
       "company": "Robinhood",
       "first_seen": "2026-12-01T19:24:30+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "Enterprise Security Intern (Summer 2027)",
@@ -3107,7 +3087,7 @@
     "cae9fb7e7993d97f": {
       "company": "Zoox",
       "first_seen": "2026-12-01T02:13:53+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-30",
       "posted_source": "source",
       "title": "PhD Data Scientist Intern [Summer 2027]",
@@ -3116,7 +3096,7 @@
     "cbe983e13a17cec9": {
       "company": "Lightmatter",
       "first_seen": "2026-11-16T22:09:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-16",
       "posted_source": "first_seen",
       "title": "Data & AI Platform, Intern - Summer 2027",
@@ -3125,7 +3105,7 @@
     "d06317d08774fb64": {
       "company": "Waymo",
       "first_seen": "2026-10-19T21:07:10+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-19",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
@@ -3134,7 +3114,7 @@
     "d067a318128bc865": {
       "company": "Waymo",
       "first_seen": "2026-10-22T23:26:12+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-22",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
@@ -3143,7 +3123,7 @@
     "d08ac7017a16f974": {
       "company": "Roblox",
       "first_seen": "2026-12-16T01:18:10+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-16",
       "posted_source": "first_seen",
       "title": "[2027] Security Software Engineer, Early Career",
@@ -3152,7 +3132,7 @@
     "d20f77c23b28ee11": {
       "company": "Waymo",
       "first_seen": "2026-09-29T02:01:14+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-29",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
@@ -3161,7 +3141,7 @@
     "d41c0f8d706f8e37": {
       "company": "Waymo",
       "first_seen": "2026-09-14T19:25:23+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-14",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
@@ -3170,7 +3150,7 @@
     "d52a1e8c069134a6": {
       "company": "Zoox",
       "first_seen": "2026-11-25T23:40:52+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-20",
       "posted_source": "source",
       "title": "Supply Chain AI Intern [Summer 2027]",
@@ -3179,7 +3159,7 @@
     "d66f2636e849e7ac": {
       "company": "Waymo",
       "first_seen": "2026-09-22T22:13:27+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-22",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Data Science",
@@ -3188,7 +3168,7 @@
     "d88d1e8ff46c9f4f": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-10-29T01:50:48+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-28",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - Robotics - United States",
@@ -3197,7 +3177,7 @@
     "dbd82f5bf773fed4": {
       "company": "Relativity Space",
       "first_seen": "2026-12-07T22:57:02+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-07",
       "posted_source": "first_seen",
       "title": "AI Software Engineer I",
@@ -3206,7 +3186,7 @@
     "dc4f2c7a0402af15": {
       "company": "Ramp",
       "first_seen": "2026-11-13T22:41:28+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-13",
       "posted_source": "source",
       "title": "Risk Strategy Intern",
@@ -3215,7 +3195,7 @@
     "dd25bb5317fb1dff": {
       "company": "Waymo",
       "first_seen": "2026-09-21T23:20:32+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-21",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
@@ -3224,7 +3204,7 @@
     "ddc7d78cbe30bf7f": {
       "company": "Waymo",
       "first_seen": "2026-12-17T21:17:28+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-17",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
@@ -3233,7 +3213,7 @@
     "df059c5fa68b0b2d": {
       "company": "Waymo",
       "first_seen": "2026-12-01T02:13:53+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
@@ -3242,7 +3222,7 @@
     "df10dd10487bd94f": {
       "company": "Waymo",
       "first_seen": "2026-10-23T22:21:48+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-23",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
@@ -3251,7 +3231,7 @@
     "e063d5f40874f486": {
       "company": "Annapurna Labs (U.S.) Inc.",
       "first_seen": "2026-12-15T05:15:05+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-14",
       "posted_source": "source",
       "title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
@@ -3260,7 +3240,7 @@
     "e19faeeea39f784f": {
       "company": "Semgrep",
       "first_seen": "2026-09-14T23:10:55+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-14",
       "posted_source": "source",
       "title": "Software Engineer Intern",
@@ -3269,7 +3249,7 @@
     "e564644079f9e8a2": {
       "company": "Hex",
       "first_seen": "2026-10-13T00:45:01+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-12",
       "posted_source": "source",
       "title": "AI Engineer Intern",
@@ -3278,7 +3258,7 @@
     "e74626bd0a2c3826": {
       "company": "Hex",
       "first_seen": "2026-10-02T05:43:11+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-02-11",
       "posted_source": "source",
       "title": "AI Research Engineer",
@@ -3287,7 +3267,7 @@
     "ebbb37d74f2a44ff": {
       "company": "Waymo",
       "first_seen": "2026-10-22T23:26:12+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-22",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Research, RSI for Autonomous Driving",
@@ -3296,7 +3276,7 @@
     "ebd8216078913873": {
       "company": "Lyft",
       "first_seen": "2026-10-06T21:41:13+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-06",
       "posted_source": "first_seen",
       "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
@@ -3305,7 +3285,7 @@
     "f024b1331e01b864": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - Natural Language Processing and Speech Technologies - United States, PhD Student Science Recruiting",
@@ -3314,7 +3294,7 @@
     "f1aa83a0e05382d2": {
       "company": "Pinterest",
       "first_seen": "2026-10-01T19:35:03+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-01",
       "posted_source": "first_seen",
       "title": "PhD Data Science Internship 2027 (USA)",
@@ -3323,16 +3303,25 @@
     "f3531bb1282a7930": {
       "company": "Lucid Motors",
       "first_seen": "2026-11-20T21:09:58+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-11-20",
       "posted_source": "first_seen",
       "title": "Intern, AI/ML, Vehicle Infotainment, Summer 2027",
       "url": "https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007"
     },
+    "f36829ae5c52368f": {
+      "company": "Roblox",
+      "first_seen": "2026-12-18T00:47:48+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
+      "posted_at": "2026-12-18",
+      "posted_source": "first_seen",
+      "title": "[2027] Analytics Data Product Intern",
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779"
+    },
     "f4b51ac60eb5de4c": {
       "company": "Snorkel AI",
       "first_seen": "2026-12-01T02:13:53+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-01",
       "posted_source": "first_seen",
       "title": "Research Internship \u2014 Open Benchmarks Red Team",
@@ -3341,7 +3330,7 @@
     "f70de5dd8931709b": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-12-09T21:08:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-09",
       "posted_source": "source",
       "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
@@ -3350,7 +3339,7 @@
     "f936984c17d26f73": {
       "company": "Sierra AI",
       "first_seen": "2026-10-31T05:47:51+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-10-31",
       "posted_source": "source",
       "title": "Research Intern",
@@ -3359,7 +3348,7 @@
     "fbdbabd77bd5e44e": {
       "company": "Scale AI",
       "first_seen": "2026-09-04T16:25:17+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-04",
       "posted_source": "first_seen",
       "title": "Software Engineer - New Grad",
@@ -3368,7 +3357,7 @@
     "ff7fad6f7eabf4ce": {
       "company": "Amazon.com Services LLC",
       "first_seen": "2026-09-30T06:47:09+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-09-30",
       "posted_source": "source",
       "title": "2027 Applied Science Internship - United States, PhD Student Science Recruiting Frontier AI & Robotics, Frontier AI & Robotics",
@@ -3377,7 +3366,7 @@
     "ffbf4a9269f4666b": {
       "company": "Waymo",
       "first_seen": "2026-12-11T03:34:31+00:00",
-      "last_seen": "2026-12-17T21:17:28+00:00",
+      "last_seen": "2026-12-18T00:47:48+00:00",
       "posted_at": "2026-12-11",
       "posted_source": "first_seen",
       "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
