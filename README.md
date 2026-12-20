@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **148 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **94 new** in the last 48h · **506 companies polled** · updated Dec 20, 2026 at 18:27 UTC.
+A self-updating engine that tracks **148 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **93 new** in the last 48h · **506 companies polled** · updated Dec 20, 2026 at 22:28 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -159,7 +159,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Sierra ✓ | Software Engineer Intern, Agent (Summer 2027) | Internship | San Francisco, CA | 2026-08-31 | [Apply](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e/application) |
 | Annapurna Labs (U.S.) Inc. - D63 ✓ | Software Development Engineer Intern, Annapurna Labs - 2027 | Internship | Cupertino, California, USA | 2026-08-27 | [Apply](https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027) |
 | Modal Labs ✓ | ML Research Intern | Internship | New York · $15K per month | 2026-07-28 | [Apply](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a/application) |
-| Cerebras Systems ✓ | Kernel Engineer 🆕 | New Grad | Sunnyvale, CA | 2026-07-23 | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application) |
+| Cerebras Systems ✓ | Kernel Engineer | New Grad | Sunnyvale, CA | 2026-07-23 | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application) |
 | Notion ✓ | Software Engineer, Early Career (AI) | New Grad | San Francisco, California · $130,000-$150,000 | 2026-07-06 | [Apply](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28/application) |
 | Amazon.com Services LLC ✓ | 2026 Fall Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting | Internship | Seattle, Washington, USA | 2026-04-16 | [Apply](https://www.amazon.jobs/en/jobs/10394156/2026-fall-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting) |
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
@@ -212,7 +212,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 421 feeds fetched · 148 open roles · 103.5s.
+Engine (last run): 506 companies · 421 feeds fetched · 148 open roles · 106.3s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
