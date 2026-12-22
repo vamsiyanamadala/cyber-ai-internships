@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **148 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **3 new** in the last 48h · **506 companies polled** · updated Dec 22, 2026 at 08:59 UTC.
+A self-updating engine that tracks **148 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **3 new** in the last 48h · **506 companies polled** · updated Dec 22, 2026 at 16:51 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -94,8 +94,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Pinterest ✓ | PhD Machine Learning Internship 2027 (USA) | Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-19 ~ | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) |
 | Pinterest ✓ | Software Engineer Intern, AI Enablement (USA) | Internship | San Francisco, CA, US; Seattle, WA, US | 2026-12-19 ~ | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | Lyft ✓ | Applied Scientist Intern, PhD (Summer 2027) | Internship | San Francisco, CA · $64-$68/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) |
-| Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | San Francisco, CA · $58-$62/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | New York, NY · $58-$62/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
+| Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | San Francisco, CA · $58-$62/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft ✓ | PhD Machine Learning Software Engineer Intern (Summer 2027) | Internship | San Francisco, CA · $65-$68/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) |
 | Lucid Motors ✓ | AME Intern - Tech Developmnent | Internship | Phoenix, AZ | 2026-12-19 ~ | [Apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
 | Lucid Motors ✓ | Intern, AI/ML, Vehicle Infotainment, Summer 2027 | Internship | Newark, CA | 2026-12-19 ~ | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
@@ -212,7 +212,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 421 feeds fetched · 148 open roles · 110.0s.
+Engine (last run): 506 companies · 421 feeds fetched · 148 open roles · 103.7s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
