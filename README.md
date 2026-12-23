@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **151 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **6 new** in the last 48h · **506 companies polled** · updated Dec 23, 2026 at 02:26 UTC.
+A self-updating engine that tracks **151 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **6 new** in the last 48h · **506 companies polled** · updated Dec 23, 2026 at 10:10 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -168,10 +168,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 
-## Recently closed — 120 in the last 14 days
+## Recently closed — 118 in the last 14 days
 
-- Spotify — 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)
-- Spotify — 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)
 - Lucid Motors — Product Security Engineering Intern, Summer 2027
 - Waymo — 2027 Summer Intern, PhD, Planner Machine Learning
 - Waymo — 2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training
@@ -210,12 +208,14 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Roblox — [2027] Data Scientist - PhD Early Career - Safety
 - Coinbase — Machine Learning Engineer Intern
 - Snorkel AI — Research Internship — RL
+- Coinbase — Payment Risk Intern
+- Robinhood — Enterprise Risk Management Intern (Summer 2027)
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 421 feeds fetched · 151 open roles · 111.8s.
+Engine (last run): 506 companies · 421 feeds fetched · 151 open roles · 117.3s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
