@@ -1,16 +1,17 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **149 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **4 new** in the last 48h · **506 companies polled** · updated Dec 22, 2026 at 22:01 UTC.
+A self-updating engine that tracks **151 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **6 new** in the last 48h · **506 companies polled** · updated Dec 23, 2026 at 02:26 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
 > Legend: **✓** = employer has an H-1B track record in USCIS data · **🆕** = seen in the last 48h · dates marked **~** are estimated from when the engine first saw the role (the source didn't publish one). Sponsorship signals are detected from posting text and USCIS history — strong hints, not guarantees. Always confirm on the source posting.
 
 
-## Cybersecurity (15 open)
+## Cybersecurity (16 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
+| Robinhood ✓ | Security Risk Management Intern (Summer 2027) 🆕 | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-23 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
 | Snorkel AI ✓ | Research Internship — Open Benchmarks Red Team | Internship | San Francisco, CA (Hybrid) · $85.00 per hour | 2026-12-19 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004) |
 | Roblox ✓ | [2027] Security Software Engineer, Early Career | New Grad | San Mateo, CA, United States | 2026-12-19 ~ | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | Robinhood ✓ | Corporate Systems Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-19 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
@@ -27,7 +28,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Prophet Security ✓ | Software Engineer, Backend Intern | Internship | Palo Alto (In office) | 2026-08-25 | [Apply](https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612/application) |
 | Palantir ✓ | Information Security Engineer, Internship | Internship | New York, NY | 2022-08-03 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
 
-## AI/ML (134 open)
+## AI/ML (135 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
@@ -36,8 +37,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning Engineer 🆕 | Internship | Mountain View, California | 2026-12-21 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | Airbnb ✓ | Data Science Intern, Guest & Host (PhD) 🆕 | Internship | San Francisco, CA | 2026-12-21 ~ | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | Waymo ✓ | 2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257205) |
-| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | San Francisco, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
+| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | San Francisco, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8279620) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model) | Internship | Mountain View, California, United States | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8358262) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257801) |
@@ -116,6 +117,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Coinbase ✓ | Payment Risk Intern | Internship | Hybrid - New York, NY | 2026-12-19 ~ | [Apply](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) |
 | Coinbase ✓ | People Analytics Intern | Internship | Hybrid - New York, NY | 2026-12-19 ~ | [Apply](https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517) |
 | Anthropic ✓ | Associate Applied AI, Rotational Program | New Grad | San Francisco, CA | 2026-12-19 ~ | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
+| Amazon.com Services LLC ✓ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) 🆕 | New Grad | Seattle, Washington, USA | 2026-12-22 | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
 | Pika ✓ | Growth Analytics Intern, Applied AI | Internship | Palo Alto HQ | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153/application) |
 | Amazon.com Services LLC ✓ | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Internship | Boston, Massachusetts, USA | 2026-12-16 | [Apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | Annapurna Labs (U.S.) Inc. ✓ | Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027 | Internship | Austin, Texas, USA | 2026-12-14 | [Apply](https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027) |
@@ -213,7 +215,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 421 feeds fetched · 149 open roles · 111.6s.
+Engine (last run): 506 companies · 421 feeds fetched · 151 open roles · 111.8s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
