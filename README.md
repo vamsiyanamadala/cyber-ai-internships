@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **148 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **5 new** in the last 48h · **506 companies polled** · updated Dec 23, 2026 at 23:01 UTC.
+A self-updating engine that tracks **149 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **5 new** in the last 48h · **506 companies polled** · updated Dec 24, 2026 at 03:20 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -28,18 +28,18 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Prophet Security ✓ | Software Engineer, Backend Intern | Internship | Palo Alto (In office) | 2026-08-25 | [Apply](https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612/application) |
 | Palantir ✓ | Information Security Engineer, Internship | Internship | New York, NY | 2022-08-03 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
 
-## AI/ML (132 open)
+## AI/ML (133 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
 | Databricks ✓ | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🆕 | New Grad | New York City, New York; San Francisco, California | 2026-12-23 ~ | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | Waymo ✓ | 2027 Summer Intern,  MS/PhD, Machine Learning Intern 🆕 | Internship | Mountain View, California | 2026-12-22 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
-| Nuro ✓ | 2027 Summer Intern, MS/PhD, Scenario Reconstruction 🆕 | Internship | Mountain View, California (HQ) | 2026-12-22 ~ | [Apply](https://nuro.ai/careersitem?gh_jid=8470431) |
+| Nuro ✓ | 2027 Summer Intern, MS/PhD, Scenario Reconstruction | Internship | Mountain View, California (HQ) | 2026-12-22 ~ | [Apply](https://nuro.ai/careersitem?gh_jid=8470431) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Internship | Mountain View, California | 2026-12-21 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | Airbnb ✓ | Data Science Intern, Guest & Host (PhD) | Internship | San Francisco, CA | 2026-12-21 ~ | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | Waymo ✓ | 2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257205) |
-| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | San Francisco, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
+| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8279620) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model) | Internship | Mountain View, California, United States | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8358262) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257801) |
@@ -120,6 +120,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Annapurna Labs (U.S.) Inc. ✓ | Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027 | Internship | Austin, Texas, USA | 2026-12-14 | [Apply](https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027) |
 | Amazon.com Services LLC ✓ | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | New Grad | New York, New York, USA | 2026-12-09 | [Apply](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
 | Amazon.com Services LLC ✓ | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle Design & Test, Prime Air-Dev | Internship | Seattle, Washington, USA | 2026-12-08 | [Apply](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) |
+| Abridge ✓ | Research Scientist Intern 🆕 | Internship | NYC Office · $57 | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application) |
 | Skydio ✓ | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | Internship | San Mateo, California, United States · $47/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb/application) |
 | Zoox ✓ | PhD Data Scientist Intern [Summer 2027] | Internship | Foster City, CA | 2026-11-30 | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | Snowflake ✓ | Product Management Intern (Summer 2027) | Internship | US-CA-Menlo Park · $60 – $70 per hour | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application) |
@@ -212,7 +213,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 422 feeds fetched · 148 open roles · 104.0s.
+Engine (last run): 506 companies · 422 feeds fetched · 149 open roles · 104.1s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
