@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **150 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **5 new** in the last 48h · **506 companies polled** · updated Dec 24, 2026 at 23:30 UTC.
+A self-updating engine that tracks **150 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **3 new** in the last 48h · **506 companies polled** · updated Dec 25, 2026 at 06:07 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -11,7 +11,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
-| Robinhood ✓ | Security Risk Management Intern (Summer 2027) 🆕 | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-23 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
+| Robinhood ✓ | Security Risk Management Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-23 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
 | Snorkel AI ✓ | Research Internship — Open Benchmarks Red Team | Internship | San Francisco, CA (Hybrid) · $85.00 per hour | 2026-12-19 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004) |
 | Roblox ✓ | [2027] Security Software Engineer, Early Career | New Grad | San Mateo, CA, United States | 2026-12-19 ~ | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | Robinhood ✓ | Corporate Systems Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-19 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
@@ -38,8 +38,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Internship | Mountain View, California | 2026-12-21 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | Airbnb ✓ | Data Science Intern, Guest & Host (PhD) | Internship | San Francisco, CA | 2026-12-21 ~ | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | Waymo ✓ | 2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257205) |
-| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | San Francisco, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
+| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8279620) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model) | Internship | Mountain View, California, United States | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8358262) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257801) |
@@ -115,7 +115,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Coinbase ✓ | Payment Risk Intern | Internship | Hybrid - New York, NY | 2026-12-19 ~ | [Apply](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) |
 | Anthropic ✓ | Associate Applied AI, Rotational Program | New Grad | San Francisco, CA | 2026-12-19 ~ | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
 | Amazon.com Services LLC ✓ | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) 🆕 | New Grad | Seattle, Washington, USA | 2026-12-24 | [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
-| Amazon.com Services LLC ✓ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) 🆕 | New Grad | Seattle, Washington, USA | 2026-12-22 | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
+| Amazon.com Services LLC ✓ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | New Grad | Seattle, Washington, USA | 2026-12-22 | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
 | Pika ✓ | Growth Analytics Intern, Applied AI | Internship | Palo Alto HQ | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153/application) |
 | Amazon.com Services LLC ✓ | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Internship | Boston, Massachusetts, USA | 2026-12-16 | [Apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | Annapurna Labs (U.S.) Inc. ✓ | Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027 | Internship | Austin, Texas, USA | 2026-12-14 | [Apply](https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027) |
@@ -167,10 +167,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 
-## Recently closed — 121 in the last 14 days
+## Recently closed — 119 in the last 14 days
 
-- Waymo — 2027 Summer Intern, PhD, Planner Machine Learning
-- Waymo — 2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training
 - Wing — Machine Learning Engineering Intern, Summer 2027
 - Waymo — 2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics
 - Waymo — 2027 Summer Intern, PhD, Learning-Based Behavior for Special Vehicles
@@ -209,12 +207,14 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Coinbase — Payment Risk Intern
 - Robinhood — Enterprise Risk Management Intern (Summer 2027)
 - Waymo — 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations
+- Waymo — 2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation
+- Coinbase — Security Engineer Intern
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 422 feeds fetched · 150 open roles · 110.3s.
+Engine (last run): 506 companies · 422 feeds fetched · 150 open roles · 105.8s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
