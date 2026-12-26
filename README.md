@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **148 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **3 new** in the last 48h · **506 companies polled** · updated Dec 25, 2026 at 19:53 UTC.
+A self-updating engine that tracks **148 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **2 new** in the last 48h · **506 companies polled** · updated Dec 26, 2026 at 00:05 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -32,7 +32,7 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
-| Databricks ✓ | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🆕 | New Grad | New York City, New York; San Francisco, California | 2026-12-23 ~ | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
+| Databricks ✓ | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New Grad | New York City, New York; San Francisco, California | 2026-12-23 ~ | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | Waymo ✓ | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | Internship | Mountain View, California | 2026-12-22 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 | Nuro ✓ | 2027 Summer Intern, MS/PhD, Scenario Reconstruction | Internship | Mountain View, California (HQ) | 2026-12-22 ~ | [Apply](https://nuro.ai/careersitem?gh_jid=8470431) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Internship | Mountain View, California | 2026-12-21 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
@@ -165,10 +165,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 
-## Recently closed — 121 in the last 14 days
+## Recently closed — 119 in the last 14 days
 
-- Wing — Machine Learning Engineering Intern, Summer 2027
-- Waymo — 2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics
 - Waymo — 2027 Summer Intern, PhD, Learning-Based Behavior for Special Vehicles
 - Pika — Research Intern (BS/MS/PhD)
 - Coinbase — Employee and Workplace Experience Intern
@@ -207,12 +205,14 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Waymo — 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations
 - Waymo — 2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation
 - Coinbase — Security Engineer Intern
+- SambaNova Systems — Machine Learning Engineer Intern
+- Waymo — 2027 Summer Intern, PhD, Research, Behavior Post-training
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 420 feeds fetched · 148 open roles · 109.7s.
+Engine (last run): 506 companies · 420 feeds fetched · 148 open roles · 107.0s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
