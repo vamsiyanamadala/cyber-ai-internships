@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **147 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **0 new** in the last 48h · **506 companies polled** · updated Dec 30, 2026 at 16:11 UTC.
+A self-updating engine that tracks **147 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **1 new** in the last 48h · **506 companies polled** · updated Dec 30, 2026 at 22:09 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -32,14 +32,14 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
-| Databricks ✓ | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New Grad | New York City, New York; San Francisco, California | 2026-12-23 ~ | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
+| Databricks ✓ | AI FDE (Forward Deployed Engineer) - New Grad (2027) 🆕 | New Grad | New York City, New York; San Francisco, California | 2026-12-30 ~ | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | Waymo ✓ | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | Internship | Mountain View, California | 2026-12-22 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 | Nuro ✓ | 2027 Summer Intern, MS/PhD, Scenario Reconstruction | Internship | Mountain View, California (HQ) | 2026-12-22 ~ | [Apply](https://nuro.ai/careersitem?gh_jid=8470431) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Internship | Mountain View, California | 2026-12-21 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | Airbnb ✓ | Data Science Intern, Guest & Host (PhD) | Internship | San Francisco, CA | 2026-12-21 ~ | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | Waymo ✓ | 2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257205) |
-| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | San Francisco, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
+| Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8279620) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models | Internship | Mountain View, CA, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257801) |
 | Waymo ✓ | 2027 Summer Intern, MS/PhD, Semantics | Internship | Mountain View, California, USA | 2026-12-19 ~ | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8244128) |
@@ -93,8 +93,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Pinterest ✓ | PhD Data Science Internship 2027 (USA) | Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-19 ~ | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) |
 | Pinterest ✓ | PhD Machine Learning Internship 2027 (USA) | Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-19 ~ | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) |
 | Pinterest ✓ | Software Engineer Intern, AI Enablement (USA) | Internship | San Francisco, CA, US; Seattle, WA, US | 2026-12-19 ~ | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
-| Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | New York, NY · $58-$62/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | San Francisco, CA · $58-$62/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
+| Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | Internship | New York, NY · $58-$62/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | Lyft ✓ | PhD Machine Learning Software Engineer Intern (Summer 2027) | Internship | San Francisco, CA · $65-$68/hour | 2026-12-19 ~ | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) |
 | Lucid Motors ✓ | AME Intern - Tech Developmnent | Internship | Phoenix, AZ | 2026-12-19 ~ | [Apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
 | Lucid Motors ✓ | Intern, AI/ML, Vehicle Infotainment, Summer 2027 | Internship | Newark, CA | 2026-12-19 ~ | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
@@ -166,7 +166,6 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 
 ## Recently closed — 113 in the last 14 days
 
-- Waymo — 2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model
 - Waymo — 2027 Summer Intern, PhD, Research Scientist Intern
 - Waymo — 2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)
 - Affirm — Software Engineer Intern - Machine Learning (Summer 2027), Early Career
@@ -206,12 +205,13 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Databricks — AI Engineer – Forward Deployed Engineering (AI FDE)
 - Databricks — Data Science Intern (2027 Start)
 - Lightmatter — Packaging Thermal and Mechanical Analysis Internship - Summer 2027
+- Waymo — 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 418 feeds fetched · 147 open roles · 117.1s.
+Engine (last run): 506 companies · 418 feeds fetched · 147 open roles · 103.4s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
