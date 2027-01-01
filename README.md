@@ -1,6 +1,6 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **147 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **1 new** in the last 48h · **506 companies polled** · updated Dec 31, 2026 at 18:50 UTC.
+A self-updating engine that tracks **147 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **1 new** in the last 48h · **506 companies polled** · updated Jan 01, 2027 at 00:42 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
@@ -164,11 +164,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 
-## Recently closed — 113 in the last 14 days
+## Recently closed — 110 in the last 14 days
 
-- Waymo — 2027 Summer Intern, PhD, Research Scientist Intern
-- Waymo — 2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)
-- Affirm — Software Engineer Intern - Machine Learning (Summer 2027), Early Career
 - Waymo — 2027 Summer Intern, MS/PhD, Machine Learning Engineer
 - Scale AI — Software Engineering Intern (Summer 2027)
 - Scale AI — Software Engineer, Public Sector - New Grad
@@ -206,12 +203,15 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Databricks — Data Science Intern (2027 Start)
 - Lightmatter — Packaging Thermal and Mechanical Analysis Internship - Summer 2027
 - Waymo — 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer
+- Waymo — 2027 Summer Intern, PhD, Research Scientist, Foundation Models
+- Lyft — Applied Scientist Intern, PhD (Summer 2027)
+- Sezzle — Product Data Intern
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 418 feeds fetched · 147 open roles · 106.9s.
+Engine (last run): 506 companies · 418 feeds fetched · 147 open roles · 103.9s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
