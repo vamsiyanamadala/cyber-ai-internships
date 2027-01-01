@@ -1,23 +1,19 @@
 # Cyber, AI & Software — Internships, Co-ops, Apprenticeships & New Grad (US)
 
-A self-updating engine that tracks **147 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **1 new** in the last 48h · **506 companies polled** · updated Jan 01, 2027 at 00:42 UTC.
+A self-updating engine that tracks **143 open** early-career Cybersecurity, AI/ML and Software roles in the United States and rebuilds this page automatically. **1 new** in the last 48h · **506 companies polled** · updated Jan 01, 2027 at 08:26 UTC.
 
 Sponsorship policy: **require_history** (min petitions = 1). Roles that state they won't sponsor are excluded, and citizenship/clearance-only roles are excluded.
 
 > Legend: **✓** = employer has an H-1B track record in USCIS data · **🆕** = seen in the last 48h · dates marked **~** are estimated from when the engine first saw the role (the source didn't publish one). Sponsorship signals are detected from posting text and USCIS history — strong hints, not guarantees. Always confirm on the source posting.
 
 
-## Cybersecurity (16 open)
+## Cybersecurity (12 open)
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|---|
-| Robinhood ✓ | Security Risk Management Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-23 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
 | Snorkel AI ✓ | Research Internship — Open Benchmarks Red Team | Internship | San Francisco, CA (Hybrid) · $85.00 per hour | 2026-12-19 ~ | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004) |
 | Roblox ✓ | [2027] Security Software Engineer, Early Career | New Grad | San Mateo, CA, United States | 2026-12-19 ~ | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
-| Robinhood ✓ | Corporate Systems Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-19 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
-| Robinhood ✓ | Crypto Compliance Intern (Summer 2027) | Internship | New York, NY · $24.65 - $29 per hour | 2026-12-19 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
 | Robinhood ✓ | Enterprise Risk Management Intern (Summer 2027) | Internship | Washington, DC · $24.65 - $29 per hour | 2026-12-19 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
-| Robinhood ✓ | Enterprise Security Intern (Summer 2027) | Internship | Menlo Park, CA · $24.65 - $29 per hour | 2026-12-19 ~ | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | Lightmatter ✓ | IT and Security Intern – Summer 2027 | Internship | Boston, MA | 2026-12-19 ~ | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008) |
 | Labelbox ✓ | Cyber Security Intern (contract) | Internship | Remote, United States | 2026-12-19 ~ | [Apply](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) |
 | Coinbase ✓ | Security Engineer Intern | Internship | Hybrid - New York, NY | 2026-12-19 ~ | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
@@ -164,11 +160,8 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 | Hex ✓ | AI Research Engineer | New Grad | New York · $214K – $285K • Offers Equity | 2026-02-11 | [Apply](https://jobs.ashbyhq.com/hex/4159564c-f4a6-4034-93a6-928c579d96ce/application) |
 | Cerebras Systems ✓ | CoDesign & NextGen - New College Grad | New Grad | Sunnyvale, CA · $145,000-$155,000 | 2026-01-07 | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 
-## Recently closed — 110 in the last 14 days
+## Recently closed — 111 in the last 14 days
 
-- Waymo — 2027 Summer Intern, MS/PhD, Machine Learning Engineer
-- Scale AI — Software Engineering Intern (Summer 2027)
-- Scale AI — Software Engineer, Public Sector - New Grad
 - Cerebras Systems — Kernel Engineer - New Grad
 - Waymo — 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation
 - Coinbase — Software Engineer Intern
@@ -206,12 +199,15 @@ Sponsorship policy: **require_history** (min petitions = 1). Roles that state th
 - Waymo — 2027 Summer Intern, PhD, Research Scientist, Foundation Models
 - Lyft — Applied Scientist Intern, PhD (Summer 2027)
 - Sezzle — Product Data Intern
+- Snorkel AI — Research Internship —  Frontier Benchmarks & Environments
+- Datadog — Research Science Intern (PhD)
+- Lightmatter — IT and Security Intern – Summer 2027
 
 ## How this stays current
 
 A small async Python engine reads public ATS feeds (amazonjobs, ashby, greenhouse, lever, recruitee, smartrecruiters) directly, keeps only US cybersecurity/AI internships, co-ops, and apprenticeships, applies the sponsorship filter, de-duplicates across sources, records each role's first-seen date once so ordering never shifts, and regenerates this page. Full source and setup are in the repo.
 
-Engine (last run): 506 companies · 418 feeds fetched · 147 open roles · 103.9s.
+Engine (last run): 506 companies · 418 feeds fetched · 143 open roles · 109.7s.
 
 
 _Data files: [`data/internships.csv`](data/internships.csv) · [`data/internships.json`](data/internships.json) · [RSS](docs/feed.xml). Roles can close anytime — confirm before applying._
